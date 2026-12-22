@@ -1,0 +1,44 @@
+---
+layout: null
+sitemap: false
+---
+
+# Document Normalizer - Mobile Editions (v3.x)
+
+> This Layer URL: https://www.dynamsoft.com/document-normalizer/docs/mobile/
+
+This documentation covers the Document Normalizer module of Dynamsoft Capture Vision SDK v3.x. It defines the Document Normalizer APIs for mobile platform editions.
+
+**Language Editions:**
+- Android: https://www.dynamsoft.com/document-normalizer/docs/mobile/programming/android/api-reference/processed-document-result.md
+- iOS: https://www.dynamsoft.com/document-normalizer/docs/mobile/programming/ios/api-reference/processed-document-result.md
+- .NET MAUI: https://www.dynamsoft.com/document-normalizer/docs/mobile/programming/maui/user-guide.md
+- Flutter: https://www.dynamsoft.com/document-normalizer/docs/mobile/programming/flutter/api-reference/processed-document-result.md
+- React Native: https://www.dynamsoft.com/document-normalizer/docs/mobile/programming/react-native/api-reference/processed-document-result.md
+
+## LLM Guidance
+
+- `CaptureVisionRouter`, from the Workflow Layer, is the entry point. This layer documents the Document Normalizer results, settings, and module classes.
+- Install the Capture Vision bundle: `com.dynamsoft:capturevisionbundle` (Android), `DynamsoftCaptureVisionBundle` (iOS), or `Dynamsoft.CaptureVisionBundle.Maui` (.NET MAUI).
+- For camera input, set a Camera Enhancer instance as the input of the router, then start to capture with a preset template.
+- The preset template `DetectAndNormalizeDocument_Default` detects document boundaries and normalizes the documents. `DetectDocumentBoundaries_Default` only detects, and `NormalizeDocument_Default` only normalizes.
+- `ProcessedDocumentResult` holds the detected quadrilaterals, the deskewed images, and the enhanced images. During live capture, implement `CapturedResultReceiver` and read the result in `onProcessedDocumentResultReceived`. In .NET MAUI, the names are `ICapturedResultReceiver` and `OnProcessedDocumentResultReceived`.
+- `SimplifiedDocumentNormalizerSettings` holds the simple settings. The full parameter reference is at https://www.dynamsoft.com/capture-vision/docs/core/parameters/reference/.
+
+## Related Layers
+
+**Workflow Layer (CaptureVisionRouter):**
+- Server Editions: https://www.dynamsoft.com/capture-vision/docs/server/llms.txt
+- Web Editions: https://www.dynamsoft.com/capture-vision/docs/web/llms.txt
+- Mobile Editions: https://www.dynamsoft.com/capture-vision/docs/mobile/llms.txt
+
+**Core Concepts & Parameter Layer:**
+- Parameter & Architecture Reference: https://www.dynamsoft.com/capture-vision/docs/core/llms.txt
+
+**Other Document Normalizer Editions:**
+- Server Editions: https://www.dynamsoft.com/document-normalizer/docs/server/llms.txt
+
+## Pages
+
+{% for article in site.pages %}{% if article.title and article.url != '/search.html' %}{% unless article.ignore or article.url contains '/normalized-image' or article.url contains '/detected-quads-result' %}- [{{article.title}}](https://www.dynamsoft.com{{ article.url | relative_url | replace: '.html', '.md' }}): {{ article.description }}{% endunless %}{% endif %}
+{% endfor %}
