@@ -85,13 +85,13 @@ In this guide, you will learn step by step on how to build a document scanner ap
    >1. 
    ```groovy
    dependencies {
-      implementation 'com.dynamsoft:capturevisionbundle:3.4.1200'
+      implementation 'com.dynamsoft:capturevisionbundle:3.6.6000'
    }
    ```
    2. 
    ```kotlin
    dependencies {
-      implementation("com.dynamsoft:capturevisionbundle:3.4.1200")
+      implementation("com.dynamsoft:capturevisionbundle:3.6.6000")
    }
    ```
 
@@ -124,20 +124,33 @@ Add the SDK to your new project. Please read [Add the SDK](#add-the-sdk) section
 
 ### Initialize License
 
-1. Import the `LicenseManager` class and initialize the license in the file `MyApplication.java`.
+1. Create the file `MyApplication.java`, import the `LicenseManager` class, and initialize the license.
 
    ```java
+   import android.app.Application;
+   import android.util.Log;
+
    import com.dynamsoft.license.LicenseManager;
 
    public class MyApplication extends Application {
-        super.onCreate(savedInstanceState);
-        setContentView(R.layout.activity_main);
-        LicenseManager.initLicense("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9", this, (isSuccess, error) -> {
+      @Override
+      public void onCreate() {
+         super.onCreate();
+         LicenseManager.initLicense("DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9", (isSuccess, error) -> {
             if (!isSuccess) {
-                Log.e("License", "InitLicense Error: " + error);
+               Log.e("License", "InitLicense Error: " + error);
             }
-        });
+         });
+      }
    }
+   ```
+
+2. In the `AndroidManifest.xml` file, set the class as the name of the application.
+
+   ```xml
+   <application
+      android:name=".MyApplication"
+      ...>
    ```
 
    >Note:  
@@ -170,7 +183,6 @@ Add the SDK to your new project. Please read [Add the SDK](#add-the-sdk) section
    
    import com.dynamsoft.dce.CameraView;
    import com.dynamsoft.dce.CameraEnhancer;
-   import com.dynamsoft.dce.CameraEnhancerException;
    import com.dynamsoft.dce.utils.PermissionUtil;
 
    public class MainActivity extends AppCompatActivity {
@@ -210,7 +222,7 @@ Add the SDK to your new project. Please read [Add the SDK](#add-the-sdk) section
          
          ...
 
-         mRouter = new CaptureVisionRouter(MainActivity.this);
+         mRouter = new CaptureVisionRouter();
          try {
                mRouter.setInput(mCamera);
          } catch (CaptureVisionRouterException e) {
@@ -222,15 +234,20 @@ Add the SDK to your new project. Please read [Add the SDK](#add-the-sdk) section
 
 #### Add a Captured Result Receiver and Filter
 
-1. Add a result receiver to get the normalized image results.
+1. Add a result receiver to get the deskewed image results. The deskewed image is the normalized image of the document.
 
    ```java
    ...
 
-   import com.dynamsoft.core.basic_structures.CapturedResultReceiver;
+   import android.content.Intent;
+
+   import androidx.annotation.NonNull;
+
+   import com.dynamsoft.core.basic_structures.EnumCrossVerificationStatus;
    import com.dynamsoft.core.basic_structures.ImageData;
-   import com.dynamsoft.cvr.EnumPresetTemplate;
-   import com.dynamsoft.ddn.NormalizedImagesResult;
+   import com.dynamsoft.cvr.CapturedResultReceiver;
+   import com.dynamsoft.ddn.DeskewedImageResultItem;
+   import com.dynamsoft.ddn.ProcessedDocumentResult;
 
    public class MainActivity extends AppCompatActivity {
       
@@ -245,18 +262,19 @@ Add the SDK to your new project. Please read [Add the SDK](#add-the-sdk) section
          ...
          
          mRouter.addResultReceiver(new CapturedResultReceiver() {
-               @Override
-               public void onNormalizedImagesReceived(NormalizedImagesResult result) {
-                  if (result.getItems().length > 0) {
-                     NormalizedImageResultItem normalizedImageResultItem = result.getItems()[0];
-                     if (normalizedImageResultItem.getCrossVerificationStatus() == EnumCrossVerificationStatus.CVS_PASSED || mJumpToOtherActivity)
-                     {
-                        mJumpToOtherActivity = false;
-                        mNormalizedImageData = result.getItems()[0].getImageData();
+            @Override
+            public void onProcessedDocumentResultReceived(@NonNull ProcessedDocumentResult result) {
+               if (result.getDeskewedImageResultItems().length > 0) {
+                  DeskewedImageResultItem deskewedImageResultItem = result.getDeskewedImageResultItems()[0];
+                  if (deskewedImageResultItem.getCrossVerificationStatus() == EnumCrossVerificationStatus.CVS_PASSED || mJumpToOtherActivity)
+                  {
+                     mRouter.stopCapturing();
+                     mJumpToOtherActivity = false;
+                     mNormalizedImageData = deskewedImageResultItem.getImageData();
 
-                        Intent intent = new Intent(MainActivity.this, ResultActivity.class);
-                        startActivity(intent);
-                     }
+                     Intent intent = new Intent(MainActivity.this, ResultActivity.class);
+                     startActivity(intent);
+                  }
                }
             }
          });
@@ -264,7 +282,7 @@ Add the SDK to your new project. Please read [Add the SDK](#add-the-sdk) section
    }
    ```
 
-2. Add a result cross filter to validate the normalized image result across multiple frames.
+2. Add a result cross filter to validate the deskewed image result across multiple frames.
 
    ```java
    ...
@@ -280,7 +298,7 @@ Add the SDK to your new project. Please read [Add the SDK](#add-the-sdk) section
          
          ...
          MultiFrameResultCrossFilter filter = new MultiFrameResultCrossFilter();
-         filter.enableResultCrossVerification(EnumCapturedResultItemType.CRIT_NORMALIZED_IMAGE, true);
+         filter.enableResultCrossVerification(EnumCapturedResultItemType.CRIT_DESKEWED_IMAGE, true);
          mRouter.addResultFilter(filter);
       }
    }
@@ -291,6 +309,13 @@ Add the SDK to your new project. Please read [Add the SDK](#add-the-sdk) section
 1. Override the `MainActivity.onResume` function to open camera and start video document normalization, override the `MainActivity.onPause` function to close camera and stop video document normalization.
 
    ```java
+   ...
+
+   import android.util.Log;
+
+   import com.dynamsoft.core.basic_structures.CompletionListener;
+   import com.dynamsoft.cvr.EnumPresetTemplate;
+
    public class MainActivity extends AppCompatActivity {
       
       ...
@@ -298,21 +323,17 @@ Add the SDK to your new project. Please read [Add the SDK](#add-the-sdk) section
       @Override
       public void onResume() {
          super.onResume();
-         try {
-            mCamera.open();
-            mRouter.startCapturing(EnumPresetTemplate.PT_DETECT_AND_NORMALIZE_DOCUMENT, new CompletionListener() {
-               @Override
-               public void onSuccess() {
-                    
-               }
-               @Override
-               public void onFailure(int i, String s) {
-                  Log.e(TAG, "onFailure: "+s);
-               }
-            });
-         } catch (CameraEnhancerException e) {
-            e.printStackTrace();
-         }
+         mCamera.open();
+         mRouter.startCapturing(EnumPresetTemplate.PT_DETECT_AND_NORMALIZE_DOCUMENT, new CompletionListener() {
+            @Override
+            public void onSuccess() {
+
+            }
+            @Override
+            public void onFailure(int errorCode, String errorString) {
+               Log.e("MainActivity", "onFailure: " + errorString);
+            }
+         });
       }
 
       @Override
@@ -324,9 +345,13 @@ Add the SDK to your new project. Please read [Add the SDK](#add-the-sdk) section
    }
    ```
 
-2. Add `onCaptureBtnClick` function to start the video document normalization. After start capturing, the SDK will process the video frames from the Camera Enhancer, then send the normalized image results to the registered result receiver.
+2. Add `onCaptureBtnClick` function to start the video document normalization. After start capturing, the SDK will process the video frames from the Camera Enhancer, then send the deskewed image results to the registered result receiver.
 
    ```java
+   ...
+
+   import android.view.View;
+
    public class MainActivity extends AppCompatActivity {
       
       ...
