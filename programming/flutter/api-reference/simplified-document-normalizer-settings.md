@@ -72,7 +72,6 @@ Size pageSize;
 The brightness of the normalized image result.
 
 ```dart
-@IntRange
 int brightness;
 ```
 
