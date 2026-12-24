@@ -345,7 +345,7 @@ Add the SDK to your new project. Please read [Add the SDK](#add-the-sdk) section
    }
    ```
 
-2. Add `onCaptureBtnClick` function to start the video document normalization. After start capturing, the SDK will process the video frames from the Camera Enhancer, then send the deskewed image results to the registered result receiver.
+2. Add `onCaptureBtnClick` function to confirm the capture. After you start capturing, the SDK will process the video frames from the Camera Enhancer, then send the deskewed image results to the registered result receiver.
 
    ```java
    ...
