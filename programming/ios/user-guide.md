@@ -49,7 +49,7 @@ There are two ways to add the SDK into your project - **CocoaPods**, or via **Sw
    target 'HelloWorld' do
       use_frameworks!
 
-   pod 'DynamsoftCaptureVisionBundle','3.4.1200'
+   pod 'DynamsoftCaptureVisionBundle','3.6.5000'
 
    end
    ```
@@ -66,7 +66,7 @@ There are two ways to add the SDK into your project - **CocoaPods**, or via **Sw
 
 2. In the top-right section of the window, search "https://github.com/Dynamsoft/capture-vision-spm"
 
-3. Select `capture-vision-spm`, choose `Exact version`, enter **3.4.1200**, then click **Add Package**.
+3. Select `capture-vision-spm`, choose `Exact version`, enter **3.6.6000**, then click **Add Package**.
 
 4. Check all the frameworks and add.
 
@@ -111,6 +111,9 @@ Initialize the license first. In your **ViewController** file, add the following
 #import <DynamsoftCaptureVisionBundle/DynamsoftCaptureVisionBundle.h>
 // Add LicenseVerificationListener to the interface
 @interface ViewController ()<DSLicenseVerificationListener>
+...
+@end
+@implementation ViewController
 - (void)setLicense{
    [DSLicenseManager initLicense:@"DLS2eyJvcmdhbml6YXRpb25JRCI6IjIwMDAwMSJ9" verificationDelegate:self];
 }
@@ -119,7 +122,7 @@ Initialize the license first. In your **ViewController** file, add the following
    NSLog(@"On License Verified");
    if (!isSuccess)
    {
-          NSLog(error.localizedDescription);
+          NSLog(@"%@", error.localizedDescription);
    }else
    {
           NSLog(@"License approved");
@@ -180,7 +183,7 @@ Create the instances of `CameraEnhancer` and `CameraView`.
    DSDrawingLayer * layer = [_cameraView getDrawingLayer:DSDrawingLayerIdDDN];
    [layer setVisible:true];
    // You can enable the frame filter feature of Dynamsoft Camera Enhancer.
-   //[_dce enableEnhancedFeatures:DSEnhancerFeatureFrameFilter];
+   //[_dce enableEnhancedFeatures:DSEnhancedFeatureFrameFilter];
 }
 ```
 2. 
@@ -270,7 +273,7 @@ func setUpCvr() {
    }
    ```
 
-2. Implement `onNormalizedImagesReceived` method to receive the normalized images as the captured results.
+2. Implement the `onProcessedDocumentResultReceived` method to receive the deskewed images. The deskewed image is the normalized image of the document.
 
    <div class="sample-code-prefix"></div>
    >- Objective-C
@@ -280,9 +283,10 @@ func setUpCvr() {
    ```objc
    // import ImageViewController.h. It will be implemented later.
    #import "ImageViewController.h"
-   -(void)onNormalizedImagesReceived:(DSNormalizedImagesResult *)result
+   -(void)onProcessedDocumentResultReceived:(DSProcessedDocumentResult *)result
    {
-      if (result!=nil && result.items[0].imageData!=nil && (_implementCapture || result.items[0].crossVerificationStatus == DSCrossVerificationStatusPassed))
+      DSDeskewedImageResultItem *item = result.deskewedImageResultItems.firstObject;
+      if (item.imageData!=nil && (_implementCapture || item.crossVerificationStatus == DSCrossVerificationStatusPassed))
       {
              NSLog(@"Capture confirmed");
              _implementCapture = false;
@@ -290,7 +294,7 @@ func setUpCvr() {
                 [self.cvr stopCapturing];
                 ImageViewController *imageViewController = [[ImageViewController alloc] init];
                 NSError * error;
-                imageViewController.normalizedImage = [result.items[0].imageData toUIImage:&error];
+                imageViewController.normalizedImage = [item.imageData toUIImage:&error];
                 NSLog(@"UIImage set");
                 [self.navigationController pushViewController:imageViewController animated:YES];
              });
@@ -299,8 +303,8 @@ func setUpCvr() {
    ```
    2. 
    ```swift
-   func onNormalizedImagesReceived(_ result: NormalizedImagesResult) {
-      if let item = result.items?.first {
+   func onProcessedDocumentResultReceived(_ result: ProcessedDocumentResult) {
+      if let item = result.deskewedImageResultItems?.first {
              if item.crossVerificationStatus == .passed || implementCapture {
                 guard let data = item.imageData else { return }
                 implementCapture = false
@@ -328,7 +332,7 @@ func setUpCvr() {
       ...
       [_cvr addResultReceiver:self];
       DSMultiFrameResultCrossFilter *filter = [[DSMultiFrameResultCrossFilter alloc] init];
-      [filter enableResultCrossVerification:DSCapturedResultItemTypeNormalizedImage isEnabled:true];
+      [filter enableResultCrossVerification:DSCapturedResultItemTypeDeskewedImage isEnabled:true];
       [_cvr addResultFilter:filter];
    }
    ```
@@ -338,7 +342,7 @@ func setUpCvr() {
       ...
       cvr.addResultReceiver(self)
       let filter = MultiFrameResultCrossFilter.init()
-      filter.enableResultCrossVerification(.normalizedImage, isEnabled: true)
+      filter.enableResultCrossVerification(.deskewedImage, isEnabled: true)
       cvr.addResultFilter(filter)
    }
    ```
@@ -429,7 +433,7 @@ func setUpCvr() {
 }
 - (void)viewWillDisappear:(BOOL)animated
 {
-   [super viewWillAppear:animated];
+   [super viewWillDisappear:animated];
    [_dce close];
 }
 ```
