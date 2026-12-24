@@ -16,7 +16,7 @@ The `DocumentNormalizerModule` class defines general functions of the document n
 
 *Namespace:* Dynamsoft.DocumentNormalizer.Maui
 
-*Assembly:* Dynamsoft.DocumentNormalizer.Maui
+*Assembly:* Dynamsoft.CaptureVisionBundle.Maui
 
 ```csharp
 class DocumentNormalizerModule

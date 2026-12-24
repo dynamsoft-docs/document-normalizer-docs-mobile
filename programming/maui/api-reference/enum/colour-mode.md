@@ -16,7 +16,7 @@ Enumeration `EnumImageColourMode` defines the colour mode of the normalized imag
 
 *Namespace:* Dynamsoft.DocumentNormalizer.Maui
 
-*Assembly:* Dynamsoft.DocumentNormalizer.Maui
+*Assembly:* Dynamsoft.CaptureVisionBundle.Maui
 
 ```csharp
 public enum EnumImageColourMode
