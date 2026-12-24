@@ -83,7 +83,7 @@ int Brightness { get; set ; }
 Defines the contrast of the normalized image result with an integer.
 
 ```csharp
-// contrast > 512
+// From -100 to 100
 int Contrast { get; set ; }
 ```
 

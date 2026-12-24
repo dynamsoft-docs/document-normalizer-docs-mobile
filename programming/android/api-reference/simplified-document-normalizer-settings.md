@@ -44,7 +44,7 @@ class SimplifiedDocumentNormalizerSettings
 
 ### grayscaleTransformationModes
 
-Defines the grayscale transformation modes with an array of [`EnumGrayscaleTransformationMode`]({{ site.dcv_enumerations }}core/grayscale-transformation-mode.html?lang=android) items. This parameter is important when working with inverted documents, and must be used in order to locate the inverted document boundary.
+Defines the grayscale transformation modes with an array of [`EnumGrayscaleTransformationMode`]({{ site.dcv_android_api }}core/enum/grayscale-transformation-mode.html) items. This parameter is important when working with inverted documents, and must be used in order to locate the inverted document boundary.
 
 ```java
 @EnumGrayscaleTransformationMode
@@ -62,7 +62,7 @@ int[] grayscaleEnhancementModes;
 
 ### colourMode
 
-Defines the colour mode of the normalized image with an [`EnumImageColourMode`]({{ site.dcv_enumerations }}document-normalizer/image-colour-mode.html?lang=android) member. By default, the normalized image will output in colour. In order to make the result image grayscale or binary, setting the `colourMode` to the corresponding pixel type will do the trick.
+Defines the colour mode of the normalized image with an [`EnumImageColourMode`]({{ site.dcv_parameters_reference }}document-normalizer-task-settings/colour-mode.html) member. By default, the normalized image will output in colour. In order to make the result image grayscale or binary, setting the `colourMode` to the corresponding pixel type will do the trick.
 
 ```java
 @EnumImageColourMode
@@ -91,7 +91,7 @@ int brightness;
 Defines the contrast of the normalized image result with an integer.
 
 ```java
-@IntRange(from = 512)
+@IntRange(from = -100, to = 100)
 int contrast;
 ```
 
