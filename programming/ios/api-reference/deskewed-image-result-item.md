@@ -74,11 +74,11 @@ The quadrilateral from which you get the deskewed image result item.
 >
 >1. 
 ```objc
-@property (nonatomic, nullable, readonly) DSQuadrilateral *sourceDeskewQuad
+@property (nonatomic, readonly) DSQuadrilateral *sourceDeskewQuad
 ```
 2. 
 ```swift
-var sourceDeskewQuad: Quadrilateral? { get }
+var sourceDeskewQuad: Quadrilateral { get }
 ```
 
 ### crossVerificationStatus

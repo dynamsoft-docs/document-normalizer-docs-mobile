@@ -50,11 +50,11 @@ Gets the [`DSEnhancedImageElement`](enhanced-image-element.md).
 >
 >1. 
 ```objc
--(DSEnhancedImageElement *)getEnhancedImage;
+-(nullable DSEnhancedImageElement *)getEnhancedImage;
 ```
 2. 
 ```swift
-func getEnhancedImage() -> EnhancedImageElement
+func getEnhancedImage() -> EnhancedImageElement?
 ```
 
 **Return Value**

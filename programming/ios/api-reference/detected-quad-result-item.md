@@ -35,7 +35,7 @@ class DetectedQuadResultItem: CapturedResultItem
 | Attributes | Type | Description |
 | ---------- | ---- | ----------- |
 | [`location`](#location) | *DSQuadrilateral* | A DSQuadrilateral object as the location of current object. |
-| [`confidenceAsDocumentBoundary`](#confidenceasdocumentboundary) | *NSInteger* | TThe confidence score of the detected quadrilateral's boundary, measuring the certainty that the detected quadrilateral represents the boundary of a document. |
+| [`confidenceAsDocumentBoundary`](#confidenceasdocumentboundary) | *NSUInteger* | The confidence score of the detected quadrilateral's boundary, measuring the certainty that the detected quadrilateral represents the boundary of a document. |
 | [`crossVerificationStatus`](#crossverificationstatus) | *DSCrossVerificationStatus* | The cross verification status of the result item. |
 
 The following attributes are inherited from [`DSCapturedResultItem`]({{ site.dcv_ios_api }}core/basic-structures/captured-result-item.html).
@@ -57,11 +57,11 @@ A [DSQuadrilateral]({{ site.dcv_ios_api }}core/basic-structures/quadrilateral.ht
 >
 >1. 
 ```objc
-@property(nonatomic, nullable, readonly) DSQuadrilateral *location;
+@property(nonatomic, strong, readonly) DSQuadrilateral *location;
 ```
 2. 
 ```swift
-var location: DSQuadrilateral? { get }
+var location: Quadrilateral { get }
 ```
 
 ### confidenceAsDocumentBoundary
@@ -74,11 +74,11 @@ The confidence score of the detected quadrilateral's boundary, measuring the cer
 >
 >1. 
 ```objc
-@property(nonatomic, assign, readonly) NSInteger confidenceAsDocumentBoundary;
+@property(nonatomic, assign, readonly) NSUInteger confidenceAsDocumentBoundary;
 ```
 2. 
 ```swift
-var confidenceAsDocumentBoundary: Int { get }
+var confidenceAsDocumentBoundary: UInt { get }
 ```
 
 ### crossVerificationStatus

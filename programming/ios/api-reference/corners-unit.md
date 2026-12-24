@@ -169,7 +169,7 @@ matrixToOriginalImage:(CGAffineTransform)matrixToOriginalImage;
 ```
 2. 
 ```swift
-func addCorner(_ corner: Corner, matrixToOriginalImage: CGAffineTransform) -> Int
+func add(_ corner: Corner, matrixToOriginalImage: CGAffineTransform) -> Int
 ```
 
 **Parameters**

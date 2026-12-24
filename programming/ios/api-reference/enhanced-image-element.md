@@ -49,9 +49,9 @@ Sets the image data of the enhanced image with a `DSImageData` object.
 >
 >1. 
 ```objc
-- (void)setImageData:(nullable DSImageData *)imageData;
+- (void)setImageData:(DSImageData *)imageData;
 ```
 2. 
 ```swift
-func setImageData(_ imageData: ImageData?)
+func setImageData(_ imageData: ImageData)
 ```

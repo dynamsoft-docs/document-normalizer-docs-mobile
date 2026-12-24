@@ -57,11 +57,11 @@ The deskew images represented by an array of [`DSDeskewedImageResultItem`](deske
 >
 >1. 
 ```objc
-@property (nonatomic, readonly, assign) NSArray<DSDeskewedImageResultItem *>* deskewedImageResultItems;
+@property (nonatomic, readonly, copy, nullable) NSArray<DSDeskewedImageResultItem *>* deskewedImageResultItems;
 ```
 2. 
 ```swift
-var deskewedImageResultItems: [DSDeskewedImageResultItem]? { get }
+var deskewedImageResultItems: [DeskewedImageResultItem]? { get }
 ```
 
 **Return Value**
@@ -78,11 +78,11 @@ The detected boundaries represented by an array of [`DSDetectedQuadResultItem`](
 >
 >1. 
 ```objc
-@property (nonatomic, readonly, assign) NSArray<DSDetectedQuadResultItem*>* detectedQuadResultItems;
+@property (nonatomic, readonly, copy, nullable) NSArray<DSDetectedQuadResultItem*>* detectedQuadResultItems;
 ```
 2. 
 ```swift
-var detectedQuadResultItems: [DSDetectedQuadResultItem]? { get }
+var detectedQuadResultItems: [DetectedQuadResultItem]? { get }
 ```
 
 **Return Value**
@@ -99,11 +99,11 @@ The enhanced images represented by an array of [`DSEnhancedImageResultItem`](enh
 >
 >1. 
 ```objc
-@property (nonatomic, readonly, assign) NSArray<DSEnhancedImageResultItem*>* enhancedImageResultItems;
+@property (nonatomic, readonly, copy, nullable) NSArray<DSEnhancedImageResultItem*>* enhancedImageResultItems;
 ```
 2. 
 ```swift
-var enhancedImageResultItems: [DSEnhancedImageResultItem]? { get }
+var enhancedImageResultItems: [EnhancedImageResultItem]? { get }
 ```
 
 **Return Value**

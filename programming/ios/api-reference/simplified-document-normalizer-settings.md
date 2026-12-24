@@ -33,16 +33,16 @@ class SimplifiedDocumentNormalizerSettings: NSObject
 
 | Attributes | Type | Description |
 | ---------- | ---- | ----------- |
-| [`grayscaleTransformationModes`](#grayscaletransformationmodes) | *NSArray\<NSNumber\> \** | An array of DSGrayscaleTransformationMode. It controls whether to detect the inverted document boundary. |
-| [`grayscaleEnhancementModes`](#grayscaleenhancementmodes) | *NSArray\<NSNumber\> \** | An array of DSGrayscaleEnhancementMode. |
+| [`grayscaleTransformationModes`](#grayscaletransformationmodes) | *NSArray \** | An array of DSGrayscaleTransformationMode. It controls whether to detect the inverted document boundary. |
+| [`grayscaleEnhancementModes`](#grayscaleenhancementmodes) | *NSArray \** | An array of DSGrayscaleEnhancementMode. |
 | [`colourMode`](#colourmode) | *DSImageColourMode* | The colour mode of the normalized image. |
 | [`pageSize`](#pagesize) | *CGSize* | The page size. |
 | [`brightness`](#brightness) | *NSInteger* | The brightness. |
 | [`contrast`](#contrast) | *NSInteger* | The contrast. |
-| [`maxThreadsInOneTask`](#maxthreadsinonetask) | *NSInteger* | The maximum number of threads in one task. |
+| [`maxThreadsInOneTask`](#maxthreadsinonetask) | *NSUInteger* | The maximum number of threads in one task. |
 | [`scaleDownThreshold`](#scaledownthreshold) | *NSInteger* | The scale down threshold. |
-| [`minQuadrilateralAreaRatio`](#minquadrilateralarearatio) | *int* | The minimum ratio between the target document area and the total image area. Only those exceeding this value will be output (measured in percentages). |
-| [`expectedDocumentsCount`](#expecteddocumentscount) | *int* | The number of documents expected to be detected. |
+| [`minQuadrilateralAreaRatio`](#minquadrilateralarearatio) | *NSInteger* | The minimum ratio between the target document area and the total image area. Only those exceeding this value will be output (measured in percentages). |
+| [`expectedDocumentsCount`](#expecteddocumentscount) | *NSInteger* | The number of documents expected to be detected. |
 
 ### grayscaleTransformationModes
 
@@ -54,11 +54,11 @@ Defines the grayscale transformation modes with an array of [`DSGrayscaleTransfo
 >
 >1. 
 ```objc
-@property (nonatomic, nullable, copy) NSArray<NSNumber>* grayscaleTransformationModes;
+@property (nonatomic, nullable, copy) NSArray* grayscaleTransformationModes;
 ```
 2. 
 ```swift
-var grayscaleTransformationModes: [NSNumber]? { get set }
+var grayscaleTransformationModes: [Any]? { get set }
 ```
 
 ### grayscaleEnhancementModes
@@ -71,11 +71,11 @@ Defines the grayscale enhancement modes with an array of [`DSGrayscaleEnhancemen
 >
 >1. 
 ```objc
-@property (nonatomic, nullable, copy) NSArray<NSNumber>* grayscaleEnhancementModes;
+@property (nonatomic, nullable, copy) NSArray* grayscaleEnhancementModes;
 ```
 2. 
 ```swift
-var grayscaleEnhancementModes: [NSNumber]? { get set }
+var grayscaleEnhancementModes: [Any]? { get set }
 ```
 
 ### colourMode
@@ -156,11 +156,11 @@ Defines the maximum number of threads dedicated to a single task.
 >
 >1. 
 ```objc
-@property (nonatomic, assign) NSInteger maxThreadsInOneTask;
+@property (nonatomic, assign) NSUInteger maxThreadsInOneTask;
 ```
 2. 
 ```swift
-var maxThreadsInOneTask: Int { get set }
+var maxThreadsInOneTask: UInt { get set }
 ```
 
 ### scaleDownThreshold

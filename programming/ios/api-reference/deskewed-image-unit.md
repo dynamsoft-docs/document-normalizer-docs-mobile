@@ -50,11 +50,11 @@ Gets the deskewed image of type [`DSDeskewedImageElement`](deskewed-image-elemen
 >
 >1. 
 ```objc
--(DSDeskewedImageElement *)getDeskewedImage;
+-(nullable DSDeskewedImageElement *)getDeskewedImage;
 ```
 2. 
 ```swift
-func getDeskewedImage() -> DeskewedImageElement
+func getDeskewedImage() -> DeskewedImageElement?
 ```
 
 **Return Value**
