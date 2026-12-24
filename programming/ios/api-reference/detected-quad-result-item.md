@@ -100,4 +100,4 @@ var crossVerificationStatus: CrossVerificationStatus { get }
 
 Related API:
 
-- [`DSCrossVerificationStatus`]({{ site.dcv_enumerations }}core/cross-verification-status.html)
+- [`DSCrossVerificationStatus`]({{ site.dcv_ios_api }}core/enum/cross-verification-status.html)

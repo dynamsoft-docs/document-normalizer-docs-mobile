@@ -46,7 +46,7 @@ class SimplifiedDocumentNormalizerSettings: NSObject
 
 ### grayscaleTransformationModes
 
-Defines the grayscale transformation modes with an array of [`DSGrayscaleTransformationMode`]({{ site.dcv_enumerations }}core/grayscale-transformation-mode.html?lang=objc,swift) items. This parameter is important when working with inverted documents, and must be used in order to locate the inverted document boundary.
+Defines the grayscale transformation modes with an array of [`DSGrayscaleTransformationMode`]({{ site.dcv_ios_api }}core/enum/grayscale-transformation-mode.html) items. This parameter is important when working with inverted documents, and must be used in order to locate the inverted document boundary.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -80,7 +80,7 @@ var grayscaleEnhancementModes: [Any]? { get set }
 
 ### colourMode
 
-Defines the colour mode (pixel type) of the normalized image with a [`DSImageColourMode`]({{ site.dcv_enumerations }}document-normalizer/image-colour-mode.html?lang=objc,swift) member. By default, the normalized image will output in colour. In order to make the result image grayscale or binary, setting the `colourMode` to the corresponding pixel type will do the trick.
+Defines the colour mode (pixel type) of the normalized image with a [`DSImageColourMode`]({{ site.dcv_parameters_reference }}document-normalizer-task-settings/colour-mode.html) member. By default, the normalized image will output in colour. In order to make the result image grayscale or binary, setting the `colourMode` to the corresponding pixel type will do the trick.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C

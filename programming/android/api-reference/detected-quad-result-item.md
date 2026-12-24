@@ -73,4 +73,4 @@ Returns the cross verification status of the result. The cross verification stat
 
 **Return Value**
 
-Returns the cross verification status of type [`EnumCrossVerificationStatus`]({{ site.dcv_enumerations }}core/cross-verification-status.html).
+Returns the cross verification status of type [`EnumCrossVerificationStatus`]({{ site.dcv_android_api }}core/enum/cross-verification-status.html).
