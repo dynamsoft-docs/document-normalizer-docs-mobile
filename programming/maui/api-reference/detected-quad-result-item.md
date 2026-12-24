@@ -16,7 +16,7 @@ The `DetectedQuadResultItem` class is an extension of the [`CapturedResultItem`]
 
 *Namespace:* Dynamsoft.DocumentNormalizer.Maui
 
-*Assembly:* Dynamsoft.DocumentNormalizer.Maui
+*Assembly:* Dynamsoft.CaptureVisionBundle.Maui
 
 ```csharp
 class DetectedQuadResultItem : CapturedResultItem
@@ -28,6 +28,7 @@ class DetectedQuadResultItem : CapturedResultItem
 | -------- | ---- | ----------- |
 | [`Location`](#location) | *Quadrilateral* | A Quadrilateral object as the location of the current object. |
 | [`ConfidenceAsDocumentBoundary`](#confidenceasdocumentboundary) | *int* | The confidence score of the detected quadrilateral's boundary, measuring the certainty that the detected quadrilateral represents the boundary of a document. |
+| [`CrossVerificationStatus`](#crossverificationstatus) | *EnumCrossVerificationStatus* | The cross verification status of the result item. |
 
 The following properties are inherited from [`CapturedResultItem`]({{ site.dcv_maui_api }}core/captured-result-item.html).
 
@@ -51,4 +52,12 @@ The confidence score of the detected quadrilateral's boundary, measuring the cer
 
 ```csharp
 int ConfidenceAsDocumentBoundary { get; }
+```
+
+### CrossVerificationStatus
+
+The cross verification status of the result item: `NotVerified`, `Passed`, or `Failed`.
+
+```csharp
+EnumCrossVerificationStatus CrossVerificationStatus { get; }
 ```
