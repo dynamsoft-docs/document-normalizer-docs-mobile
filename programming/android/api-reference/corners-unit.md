@@ -26,7 +26,7 @@ class CornersUnit extends IntermediateResultUnit
 
 | Methods | Description |
 | ------- | ----------- |
-| [`getCorners`](#getcorners) | Get an array of corners. It includes all corners that participate quadrilaterals assembling. |
+| [`getCorners`](#getcorners) | Get an array of corners. It includes all corners that participate in assembling quadrilaterals. |
 | [`getCount`](#getcount) | Get the number of corners. |
 | [`getCorner`](#getcorner) | Get a corner. |
 | [`removeAllCorners`](#removeallcorners) | Remove all corners. |
@@ -40,7 +40,7 @@ The following methods are inherited from class [`IntermediateResultUnit`]({{ sit
 
 ### getCorners
 
-Get an array of corners. It includes all corners that participate quadrilaterals assembling.
+Get an array of corners. It includes all corners that participate in assembling quadrilaterals.
 
 ```java
 Corner[] getCorners();

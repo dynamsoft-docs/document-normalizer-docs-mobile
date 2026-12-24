@@ -33,14 +33,14 @@ class SimplifiedDocumentNormalizerSettings: NSObject
 
 | Attributes | Type | Description |
 | ---------- | ---- | ----------- |
-| [`grayscaleTransformationModes`](#grayscaletransformationmodes) | *NSArray<NSNumber>* \* | An array of DSGrayscaleTransformationMode. It controls whether to detect the inverted document boundary. |
-| [`grayscaleEnhancementModes`](#grayscaleenhancementmodes) | *NSArray<NSNumber>* \* | An array of DSGrayscaleEnhancementModes. |
-| [`colourMode`](#colourmode) | *DSImageColourMode \* | The grayscale transformation mode. It controls whether to decode the inverted text. |
-| [`pageSize`](#pagesize) | *CGSize \* | The page size. |
-| [`brightness`](#brightness) | *NSInteger \* | The brightness. |
-| [`contrast`](#contrast) | *NSInteger \* | The contrast. |
-| [`maxThreadsInOneTask`](#maxthreadsinonetask) | *NSInteger \* | The maximum number of threads in one task. |
-| [`scaleDownThreshold`](#scaledownthreshold) | *NSInteger \* | The scale down threshold. |
+| [`grayscaleTransformationModes`](#grayscaletransformationmodes) | *NSArray\<NSNumber\> \** | An array of DSGrayscaleTransformationMode. It controls whether to detect the inverted document boundary. |
+| [`grayscaleEnhancementModes`](#grayscaleenhancementmodes) | *NSArray\<NSNumber\> \** | An array of DSGrayscaleEnhancementMode. |
+| [`colourMode`](#colourmode) | *DSImageColourMode* | The colour mode of the normalized image. |
+| [`pageSize`](#pagesize) | *CGSize* | The page size. |
+| [`brightness`](#brightness) | *NSInteger* | The brightness. |
+| [`contrast`](#contrast) | *NSInteger* | The contrast. |
+| [`maxThreadsInOneTask`](#maxthreadsinonetask) | *NSInteger* | The maximum number of threads in one task. |
+| [`scaleDownThreshold`](#scaledownthreshold) | *NSInteger* | The scale down threshold. |
 | [`minQuadrilateralAreaRatio`](#minquadrilateralarearatio) | *int* | The minimum ratio between the target document area and the total image area. Only those exceeding this value will be output (measured in percentages). |
 | [`expectedDocumentsCount`](#expecteddocumentscount) | *int* | The number of documents expected to be detected. |
 
@@ -63,7 +63,7 @@ var grayscaleTransformationModes: [NSNumber]? { get set }
 
 ### grayscaleEnhancementModes
 
-Defines the grayscale enhancement modes with an array of [`DSGrayscaleEnhancementModes`]({{ site.dcv_enumerations }}core/grayscale-enhancement-modes.html?lang=objc,swift) items. This parameter can be quite powerful in increasing the border detection rate of your application should you experience any trouble in that area. To learn more about the `grayscaleEnhancementModes` and how they can be used, please visit the main [GrayscaleEnhancementModes]({{ site.dcv_parameters }}reference/image-parameter/grayscale-enhancement-modes.html) parameter page.
+Defines the grayscale enhancement modes with an array of [`DSGrayscaleEnhancementMode`]({{ site.dcv_ios_api }}core/enum/grayscale-enhancement-mode.html) items. This parameter can be quite powerful in increasing the border detection rate of your application should you experience any trouble in that area. To learn more about the `grayscaleEnhancementModes` and how they can be used, please visit the main [GrayscaleEnhancementModes]({{ site.dcv_parameters }}reference/image-parameter/grayscale-enhancement-modes.html) parameter page.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -165,7 +165,7 @@ var maxThreadsInOneTask: Int { get set }
 
 ### scaleDownThreshold
 
-If the original image size is quite large, then the `scaledownThreshold` can be used to shrink the image and speed up the processing. If the shorter edge size is larger than the defined scale down threshold, the library will calculate the required width and height of the image and shrink it to that size before moving forward in the process.
+If the original image size is quite large, then the `scaleDownThreshold` can be used to shrink the image and speed up the processing. If the shorter edge size is larger than the defined scale down threshold, the library will calculate the required width and height of the image and shrink it to that size before moving forward in the process.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -190,7 +190,7 @@ The minimum ratio between the target document area and the total image area. Onl
 >
 >1. 
 ```objc
-@property (nonatomic, assign) NSInteger MinQuadrilateralAreaRatio;
+@property (nonatomic, assign) NSInteger minQuadrilateralAreaRatio;
 ```
 2. 
 ```swift

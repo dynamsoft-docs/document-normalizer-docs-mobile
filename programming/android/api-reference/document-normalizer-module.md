@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: DocumentNormalizerModule - Dynamsoft Document Normalizer Android SDK API Reference
-description: The class DocumentNormalizerModule provides general functions for document normalization sdk.
+description: The class DocumentNormalizerModule provides general functions for document normalization SDK.
 keywords: general functions, java, kotlin
 needGenerateH3Content: true
 needAutoGenerateSidebar: true

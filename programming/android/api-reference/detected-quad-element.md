@@ -42,4 +42,4 @@ int getConfidenceAsDocumentBoundary();
 
 **Return Value**
 
-The confidence as document boundary of current object.
+The confidence as document boundary of the current object.

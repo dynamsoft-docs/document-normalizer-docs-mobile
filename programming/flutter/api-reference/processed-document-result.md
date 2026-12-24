@@ -2,7 +2,7 @@
 layout: default-layout
 title: ProcessedDocumentResult - Dynamsoft Capture Vision Flutter SDK API Reference
 description: "Learn what ProcessedDocumentResult does in Dynamsoft Document Normalizer Flutter API, including its purpose, key data, and how it supports capture workflows."
-keywords: detected boundaries, deskew images, enhanced images, dart
+keywords: detected boundaries, deskewed images, enhanced images, dart
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
 noTitleIndex: true
@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # ProcessedDocumentResult
 
-The class `ProcessedDocumentResult` represents a collection of captured result items whose types are detected boundaries, deskew images or enhanced images.
+The class `ProcessedDocumentResult` represents a collection of captured result items whose types are detected boundaries, deskewed images or enhanced images.
 
 ## Definition
 
@@ -24,9 +24,9 @@ class ProcessedDocumentResult extends CapturedResultBase
 
 | Property | Types | Description |
 | -------- | ----- | ----------- |
-| [`DeskewedImageResultItems`](#deskewedimageresultitems) | *List<DeskewedImageResultItem>* | An array of [`DeskewedImageResultItem`](deskewed-image-result-item.md) objects, where each `DeskewedImageResultItem` represents a single deskewed image. |
-| [`DetectedQuadResultItems`](#detectedquadresultitems) | *List<DetectedQuadResultItem>* | An array of [`DetectedQuadResultItem`](detected-quad-result-item.md) objects, where each `DetectedQuadResultItem` represents a single detected boundary. |
-| [`EnhancedImageResultItems`](#enhancedimageresultitems) | *List<EnhancedImageResultItem>* | A array of [`EnhancedImageResultItem`](enhanced-image-result-item.md) objects, where each `EnhancedImageResultItem` represents a single enhnanced image. |
+| [`deskewedImageResultItems`](#deskewedimageresultitems) | *List\<DeskewedImageResultItem\>* | An array of [`DeskewedImageResultItem`](deskewed-image-result-item.md) objects, where each `DeskewedImageResultItem` represents a single deskewed image. |
+| [`detectedQuadResultItems`](#detectedquadresultitems) | *List\<DetectedQuadResultItem\>* | An array of [`DetectedQuadResultItem`](detected-quad-result-item.md) objects, where each `DetectedQuadResultItem` represents a single detected boundary. |
+| [`enhancedImageResultItems`](#enhancedimageresultitems) | *List\<EnhancedImageResultItem\>* | An array of [`EnhancedImageResultItem`](enhanced-image-result-item.md) objects, where each `EnhancedImageResultItem` represents a single enhanced image. |
 
 The following properties are inherited from [`CapturedResultBase`]({{ site.dcv_flutter_api }}core/captured-result-base.html):
 
@@ -55,7 +55,7 @@ List<DetectedQuadResultItem>? detectedQuadResultItems;
 
 ### enhancedImageResultItems
 
-A array of [`EnhancedImageResultItem`](enhanced-image-result-item.md) objects, where each `EnhancedImageResultItem` represents a single enhnanced image.
+An array of [`EnhancedImageResultItem`](enhanced-image-result-item.md) objects, where each `EnhancedImageResultItem` represents a single enhanced image.
 
 ```dart
 List<EnhancedImageResultItem>? enhancedImageResultItems;

@@ -101,7 +101,7 @@ Get the `DSDetectedQuadElement` at the specified index.
 ```
 2. 
 ```swift
-func getDetectedQuad(index: Int) -> DetectedQuadElement?
+func getDetectedQuad(_ index: Int) -> DetectedQuadElement?
 ```
 
 **Parameters**

@@ -26,7 +26,7 @@ class CandidateQuadEdgesUnit extends IntermediateResultUnit
 
 | Methods | Description |
 | ------- | ----------- |
-| [`getCandidateQuadEdges`](#getcandidatequadedges) | Get an array of edges. It includes all edges that candidate quadrilaterals assembling. |
+| [`getCandidateQuadEdges`](#getcandidatequadedges) | Get an array of edges. It includes all edges that take part in assembling candidate quadrilaterals. |
 | [`getCount`](#getcount) | Get the number of edges. |
 | [`getCandidateQuadEdge`](#getcandidatequadedge) | Get an edge. |
 | [`removeAllCandidateQuadEdges`](#removeallcandidatequadedges) | Remove all edges. |
@@ -40,7 +40,7 @@ The following methods are inherited from class [`IntermediateResultUnit`]({{ sit
 
 ### getCandidateQuadEdges
 
-Get an array of edges. It includes all edges that candidate quadrilaterals assembling.
+Get an array of edges. It includes all edges that take part in assembling candidate quadrilaterals.
 
 ```java
 Edge[] getCandidateQuadEdges();
@@ -110,7 +110,7 @@ Add a new `Edge` object to the unit.
 int addCandidateQuadEdge(Edge edge, Matrix matrixToOriginalImage);
 ```
 
-**Parameter**
+**Parameters**
 
 `[in] edge`: The edge to be added.
 

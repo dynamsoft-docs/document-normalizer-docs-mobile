@@ -1,8 +1,8 @@
 ---
 layout: default-layout
 title: ProcessedDocumentResult - Dynamsoft Capture Vision React Native SDK API Reference
-description: Interface ProcessedDocumentResult of Dynamsoft Capture Vision React Native represents a collection of captured result items whose types are detected boundaries, deskew images or enhanced images.
-keywords: detected boundaries, deskew images, enhanced images, js
+description: Interface ProcessedDocumentResult of Dynamsoft Capture Vision React Native represents a collection of captured result items whose types are detected boundaries, deskewed images or enhanced images.
+keywords: detected boundaries, deskewed images, enhanced images, js
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
 noTitleIndex: true
@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # ProcessedDocumentResult
 
-Interface `ProcessedDocumentResult` represents a collection of captured result items whose types are detected boundaries, deskew images or enhanced images.
+Interface `ProcessedDocumentResult` represents a collection of captured result items whose types are detected boundaries, deskewed images or enhanced images.
 
 ## Definition
 
@@ -24,9 +24,9 @@ interface ProcessedDocumentResult extends CapturedResultBase
 
 | Property | Types | Description |
 | -------- | ----- | ----------- |
-| [`DeskewedImageResultItems`](#deskewedimageresultitems) | *Array\<DeskewedImageResultItem\>* | An array of [`DeskewedImageResultItem`](deskewed-image-result-item.md) objects, where each `DeskewedImageResultItem` represents a single deskewed image. |
-| [`DetectedQuadResultItems`](#detectedquadresultitems) | *Array\<DetectedQuadResultItem\>* | An array of [`DetectedQuadResultItem`](detected-quad-result-item.md) objects, where each `DetectedQuadResultItem` represents a single detected boundary. |
-| [`EnhancedImageResultItems`](#enhancedimageresultitems) | *Array\<EnhancedImageResultItem\>* | A array of [`EnhancedImageResultItem`](enhanced-image-result-item.md) objects, where each `EnhancedImageResultItem` represents a single enhnanced image. |
+| [`deskewedImageResultItems`](#deskewedimageresultitems) | *Array\<DeskewedImageResultItem\>* | An array of [`DeskewedImageResultItem`](deskewed-image-result-item.md) objects, where each `DeskewedImageResultItem` represents a single deskewed image. |
+| [`detectedQuadResultItems`](#detectedquadresultitems) | *Array\<DetectedQuadResultItem\>* | An array of [`DetectedQuadResultItem`](detected-quad-result-item.md) objects, where each `DetectedQuadResultItem` represents a single detected boundary. |
+| [`enhancedImageResultItems`](#enhancedimageresultitems) | *Array\<EnhancedImageResultItem\>* | An array of [`EnhancedImageResultItem`](enhanced-image-result-item.md) objects, where each `EnhancedImageResultItem` represents a single enhanced image. |
 
 The following properties are inherited from [`CapturedResultBase`]({{ site.dcv_react_native_api }}core/captured-result-base.html):
 
@@ -55,7 +55,7 @@ detectedQuadResultItems?: Array<DetectedQuadResultItem>;
 
 ### enhancedImageResultItems
 
-A array of [`EnhancedImageResultItem`](enhanced-image-result-item.md) objects, where each `EnhancedImageResultItem` represents a single enhnanced image.
+An array of [`EnhancedImageResultItem`](enhanced-image-result-item.md) objects, where each `EnhancedImageResultItem` represents a single enhanced image.
 
 ```js
 enhancedImageResultItems?: Array<EnhancedImageResultItem>;

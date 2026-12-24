@@ -28,7 +28,7 @@ class SimplifiedDocumentNormalizerSettings
 | ---------- | ---- | ----------- |
 | [`grayscaleTransformationModes`](#grayscaletransformationmodes) | *int[]* | An array of GrayscaleTransformationMode. It controls whether to detect the inverted document boundary. |
 | [`grayscaleEnhancementModes`](#grayscaleenhancementmodes) | *int[]* | An array of GrayscaleEnhancementModes. |
-| [`colourMode`](#colourmode) | *int* | The grayscale transformation mode. It controls whether to decode the inverted text. |
+| [`colourMode`](#colourmode) | *int* | The colour mode of the normalized image. |
 | [`pageSize`](#pagesize) | *int[]* | The page size. |
 | [`brightness`](#brightness) | *int* | The brightness. |
 | [`contrast`](#contrast) | *int* | The contrast. |
@@ -38,6 +38,7 @@ class SimplifiedDocumentNormalizerSettings
 | [`expectedDocumentsCount`](#expecteddocumentscount) | *int* | The number of documents expected to be detected. |
 
 | Methods | Description |
+| ------- | ----------- |
 | [`toJson`](#tojson) | Generate a JSON string from this `SimplifiedDocumentNormalizerSettings` object. |
 | [`fromJson`](#fromjson) | Create a `SimplifiedDocumentNormalizerSettings` object from a JSON string. |
 
@@ -52,7 +53,7 @@ int[] grayscaleTransformationModes;
 
 ### grayscaleEnhancementModes
 
-Defines the grayscale enhancement modes with an array of [`EnumGrayscaleEnhancementModes`]({{ site.dcv_enumerations }}core/grayscale-enhancement-modes.html?lang=android) items. This parameter can be quite powerful in increasing the border detection rate of your application should you experience any trouble in that area. To learn more about the `grayscaleEnhancementModes` and how they can be used, please visit the main [GrayscaleEnhancementModes]({{ site.dcv_parameters }}reference/image-parameter/grayscale-enhancement-modes.html) parameter page.
+Defines the grayscale enhancement modes with an array of [`EnumGrayscaleEnhancementMode`]({{ site.dcv_android_api }}core/enum/grayscale-enhancement-mode.html) items. This parameter can be quite powerful in increasing the border detection rate of your application should you experience any trouble in that area. To learn more about the `grayscaleEnhancementModes` and how they can be used, please visit the main [GrayscaleEnhancementModes]({{ site.dcv_parameters }}reference/image-parameter/grayscale-enhancement-modes.html) parameter page.
 
 ```java
 @EnumGrayscaleEnhancementMode
@@ -104,7 +105,7 @@ int maxThreadsInOneTask;
 
 ### scaleDownThreshold
 
-If the original image size is quite large, then the `scaledownThreshold` can be used to shrink the image and speed up the processing. If the shorter edge size is larger than the defined scale down threshold, the library will calculate the required width and height of the image and shrink it to that size before moving forward in the process.
+If the original image size is quite large, then the `scaleDownThreshold` can be used to shrink the image and speed up the processing. If the shorter edge size is larger than the defined scale down threshold, the library will calculate the required width and height of the image and shrink it to that size before moving forward in the process.
 
 ```java
 int scaleDownThreshold;

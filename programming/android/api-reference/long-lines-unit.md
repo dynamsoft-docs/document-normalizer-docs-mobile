@@ -96,7 +96,7 @@ int removeLongLine(int index);
 
 **Parameters**
 
-The index of the long line to be removed.
+`[in] index`: The index of the long line to be removed.
 
 **Return Value**
 

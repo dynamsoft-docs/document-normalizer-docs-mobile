@@ -1,16 +1,16 @@
 ---
 layout: default-layout
-title: DSDeskewedImagesUnit - Dynamsoft Document Normalizer module iOS Edition API Reference
-description: The class DSDeskewedImagesUnit of Dynamsoft Document Normalizer module represents an intermediate result unit whose type is deskewed images.
+title: DSDeskewedImageUnit - Dynamsoft Document Normalizer module iOS Edition API Reference
+description: The class DSDeskewedImageUnit of Dynamsoft Document Normalizer module represents an intermediate result unit whose type is deskewed images.
 keywords: deskewed images, objective-c, swift
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
 noTitleIndex: true
 ---
 
-# DSDeskewedImagesUnit
+# DSDeskewedImageUnit
 
-The `DSDeskewedImagesUnit` class represents an intermediate result unit whose type is deskewed images.
+The `DSDeskewedImageUnit` class represents an intermediate result unit whose type is deskewed images.
 
 ## Definition
 
@@ -22,11 +22,11 @@ The `DSDeskewedImagesUnit` class represents an intermediate result unit whose ty
 >
 >1. 
 ```objc
-@interface DSDeskewedImagesUnit: DSIntermediateResultUnit
+@interface DSDeskewedImageUnit: DSIntermediateResultUnit
 ```
 2. 
 ```swift
-class DeskewedImagesUnit: IntermediateResultUnit
+class DeskewedImageUnit: IntermediateResultUnit
 ```
 
 ## Methods
@@ -76,7 +76,7 @@ Set the deskewed image with a [`DSDeskewedImageElement`](deskewed-image-element.
 ```
 2. 
 ```swift
-func setDeskewedImage(element: DeskewedImageElement, matrixToOriginalImage: CGAffineTransform) -> Int
+func setDeskewedImage(_ element: DeskewedImageElement, matrixToOriginalImage: CGAffineTransform) -> Int
 ```
 
 **Parameters**

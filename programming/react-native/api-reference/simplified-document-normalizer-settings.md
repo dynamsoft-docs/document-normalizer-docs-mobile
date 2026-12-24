@@ -2,7 +2,7 @@
 layout: default-layout
 title: SimplifiedDocumentNormalizerSettings - Dynamsoft Capture Vision React Native Edition API Reference
 description: Interface SimplifiedDocumentNormalizerSettings of Dynamsoft Capture Vision React Native edition represents the simplified document normalizer settings.
-keywords: document normalizer settings, Flutter, js
+keywords: document normalizer settings, React Native, js
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
 noTitleIndex: true
@@ -26,7 +26,7 @@ interface SimplifiedDocumentNormalizerSettings
 | -------- | ----- | ----------- |
 | [`grayscaleTransformationModes`](#grayscaletransformationmodes) | *Array\<EnumGrayscaleTransformationMode\>* | An array of GrayscaleTransformationMode. It controls whether to detect the inverted document boundary. |
 | [`grayscaleEnhancementModes`](#grayscaleenhancementmodes) | *Array\<EnumGrayscaleEnhancementMode\>* | An array of GrayscaleEnhancementModes. |
-| [`colourMode`](#colourmode) | *[EnumImageColourMode](enum/image-colour-mode.md)* | The grayscale transformation mode. It controls whether to decode the inverted text. |
+| [`colourMode`](#colourmode) | *[EnumImageColourMode](enum/image-colour-mode.md)* | The colour mode of the normalized image. |
 | [`pageSize`](#pagesize) | *Size* | The page size. |
 | [`brightness`](#brightness) | *int* | The brightness. |
 | [`contrast`](#contrast) | *int* | The contrast. |
@@ -45,7 +45,7 @@ grayscaleTransformationModes?: Int32Array | Array<EnumGrayscaleTransformationMod
 
 ### grayscaleEnhancementModes
 
-Defines the grayscale enhancement modes with an array of [`EnumGrayscaleEnhancementModes`]({{ site.dcv_react_native_api }}core/enum/grayscale-enhancement-modes.html) items. This parameter can be quite powerful in increasing the border detection rate of your application should you experience any trouble in that area. To learn more about the `grayscaleEnhancementModes` and how they can be used, please visit the main [GrayscaleEnhancementModes]({{ site.dcv_parameters }}reference/image-parameter/grayscale-enhancement-modes.html) parameter page.
+Defines the grayscale enhancement modes with an array of [`EnumGrayscaleEnhancementMode`]({{ site.dcv_react_native_api }}core/enum/grayscale-enhancement-mode.html) items. This parameter can be quite powerful in increasing the border detection rate of your application should you experience any trouble in that area. To learn more about the `grayscaleEnhancementModes` and how they can be used, please visit the main [GrayscaleEnhancementModes]({{ site.dcv_parameters }}reference/image-parameter/grayscale-enhancement-modes.html) parameter page.
 
 ```js
 grayscaleEnhancementModes?: Int32Array | Array<EnumGrayscaleEnhancementMode>
@@ -101,7 +101,7 @@ maxThreadsInOneTask?: number
 
 ### scaleDownThreshold
 
-If the original image size is quite large, then the `scaledownThreshold` can be used to shrink the image and speed up the processing. If the shorter edge size is larger than the defined scale down threshold, the library will calculate the required width and height of the image and shrink it to that size before moving forward in the process.
+If the original image size is quite large, then the `scaleDownThreshold` can be used to shrink the image and speed up the processing. If the shorter edge size is larger than the defined scale down threshold, the library will calculate the required width and height of the image and shrink it to that size before moving forward in the process.
 
 ```js
 scaleDownThreshold?: number

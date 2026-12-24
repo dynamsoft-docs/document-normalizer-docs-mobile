@@ -26,7 +26,7 @@ class DetectedQuadResultItem : CapturedResultItem
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
-| [`Location`](#location) | *Quadrilateral* | A Quadrilateral object as the location of current object. |
+| [`Location`](#location) | *Quadrilateral* | A Quadrilateral object as the location of the current object. |
 | [`ConfidenceAsDocumentBoundary`](#confidenceasdocumentboundary) | *int* | The confidence score of the detected quadrilateral's boundary, measuring the certainty that the detected quadrilateral represents the boundary of a document. |
 
 The following properties are inherited from [`CapturedResultItem`]({{ site.dcv_maui_api }}core/captured-result-item.html).

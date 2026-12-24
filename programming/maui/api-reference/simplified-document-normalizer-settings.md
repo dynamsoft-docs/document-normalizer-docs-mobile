@@ -2,7 +2,7 @@
 layout: default-layout
 title: SimplifiedDocumentNormalizerSettings - Dynamsoft Capture Vision module MAUI Edition API Reference
 description: The class SimplifiedDocumentNormalizerSettings of Dynamsoft Capture Vision module MAUI edition represents the simplified document normalizer settings.
-keywords: document normalizer settings, MAUI, java
+keywords: document normalizer settings, MAUI, csharp
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
 noTitleIndex: true
@@ -27,8 +27,8 @@ class SimplifiedDocumentNormalizerSettings
 | Property | Type | Description |
 | -------- | ---- | ----------- |
 | [`GrayscaleTransformationModes`](#grayscaletransformationmodes) | *EnumGrayscaleTransformationMode[]* | An array of GrayscaleTransformationMode. It controls whether to detect the inverted document boundary. |
-| [`GrayscaleEnhancementModes`](#grayscaleenhancementmodes) | *EnumGrayscaleEnhancementModes[]* | An array of GrayscaleEnhancementModes. |
-| [`ColourMode`](#colourmode) | *EnumImageColourMode* | The grayscale transformation mode. It controls whether to decode the inverted text. |
+| [`GrayscaleEnhancementModes`](#grayscaleenhancementmodes) | *EnumGrayscaleEnhancementMode[]* | An array of GrayscaleEnhancementModes. |
+| [`ColourMode`](#colourmode) | *EnumImageColourMode* | The colour mode of the normalized image. |
 | [`PageSize`](#pagesize) | *Size* | The page size. |
 | [`Brightness`](#brightness) | *int* | The brightness. |
 | [`Contrast`](#contrast) | *int* | The contrast. |
@@ -47,7 +47,7 @@ EnumGrayscaleTransformationMode[] GrayscaleTransformationModes { get; set ; }
 
 ### GrayscaleEnhancementModes
 
-Defines the grayscale enhancement modes with an array of [`EnumGrayscaleEnhancementModes`]({{ site.dcv_enumerations }}core/grayscale-enhancement-modes.html?lang=maui) items. This parameter can be quite powerful in increasing the border detection rate of your application should you experience any trouble in that area. To learn more about the `grayscaleEnhancementModes` and how they can be used, please visit the main [GrayscaleEnhancementModes]({{ site.dcv_parameters }}reference/image-parameter/grayscale-enhancement-modes.html) parameter page.
+Defines the grayscale enhancement modes with an array of [`EnumGrayscaleEnhancementMode`]({{ site.dcv_maui_api }}core/enum/grayscale-enhancement-mode.html) items. This parameter can be quite powerful in increasing the border detection rate of your application should you experience any trouble in that area. To learn more about the `GrayscaleEnhancementModes` and how they can be used, please visit the main [GrayscaleEnhancementModes]({{ site.dcv_parameters }}reference/image-parameter/grayscale-enhancement-modes.html) parameter page.
 
 ```csharp
 EnumGrayscaleEnhancementMode[] GrayscaleEnhancementModes { get; set; }
@@ -55,7 +55,7 @@ EnumGrayscaleEnhancementMode[] GrayscaleEnhancementModes { get; set; }
 
 ### ColourMode
 
-Defines the colour mode of the normalized image with an [`EnumImageColourMode`]({{ site.dcv_enumerations }}document-normalizer/image-colour-mode.html?lang=maui) member. By default, the normalized image will output in colour. In order to make the result image grayscale or binary, setting the `colourMode` to the corresponding pixel type will do the trick.
+Defines the colour mode of the normalized image with an [`EnumImageColourMode`]({{ site.dcv_enumerations }}document-normalizer/image-colour-mode.html?lang=maui) member. By default, the normalized image will output in colour. In order to make the result image grayscale or binary, setting the `ColourMode` to the corresponding pixel type will do the trick.
 
 ```csharp
 EnumImageColourMode ColourMode { get; set; }
@@ -63,7 +63,7 @@ EnumImageColourMode ColourMode { get; set; }
 
 ### PageSize
 
-Defines the page size of the normalized image through an integer array.
+Defines the page size of the normalized image with a `Size` object.
 
 ```csharp
 Size PageSize { get; set ; }
@@ -97,7 +97,7 @@ int MaxThreadsInOneTask { get; set ; }
 
 ### ScaleDownThreshold
 
-If the original image size is quite large, then the `scaledownThreshold` can be used to shrink the image and speed up the processing. If the shorter edge size is larger than the defined scale down threshold, the library will calculate the required width and height of the image and shrink it to that size before moving forward in the process.
+If the original image size is quite large, then the `ScaleDownThreshold` can be used to shrink the image and speed up the processing. If the shorter edge size is larger than the defined scale down threshold, the library will calculate the required width and height of the image and shrink it to that size before moving forward in the process.
 
 ```csharp
 // Default = 2300

@@ -96,7 +96,7 @@ int removeDetectedQuad(int index)
 
 **Return Value**
 
-Returns the ErrorCode if failed. otherwise, returns 0.
+Returns the ErrorCode if failed. Otherwise, returns 0.
 
 ### addDetectedQuad
 

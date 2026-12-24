@@ -1,8 +1,8 @@
 ---
 layout: default-layout
 title: DocumentNormalizerModule - Dynamsoft Capture Vision MAUI SDK API Reference
-description: The class DocumentNormalizerModule provides general functions for document normalization sdk.
-keywords: general functions, java, kotlin
+description: The class DocumentNormalizerModule provides general functions for document normalization SDK.
+keywords: general functions, csharp
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
 noTitleIndex: true

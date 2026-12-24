@@ -1,16 +1,16 @@
 ---
 layout: default-layout
-title: DeskewedImagesUnit - Dynamsoft Document Normalizer Android SDK API Reference
-description: The class DeskewedImagesUnit represents an intermediate result unit whose type is deskewed images.
+title: DeskewedImageUnit - Dynamsoft Document Normalizer Android SDK API Reference
+description: The class DeskewedImageUnit represents an intermediate result unit whose type is deskewed images.
 keywords: deskewed images, java, kotlin
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
 noTitleIndex: true
 ---
 
-# DeskewedImagesUnit
+# DeskewedImageUnit
 
-The `DeskewedImagesUnit` class represents an intermediate result unit whose type is deskewed images.
+The `DeskewedImageUnit` class represents an intermediate result unit whose type is deskewed images.
 
 ## Definition
 
@@ -19,7 +19,7 @@ The `DeskewedImagesUnit` class represents an intermediate result unit whose type
 *Assembly:* DynamsoftCaptureVisionBundle.aar
 
 ```java
-class DeskewedImagesUnit extends IntermediateResultUnit
+class DeskewedImageUnit extends IntermediateResultUnit
 ```
 
 ## Methods

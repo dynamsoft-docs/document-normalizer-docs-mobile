@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: LogicLinesUnit - Dynamsoft Document Normalizer iOS SDK API Reference
-description: The class LogicLinesUnit of DDN iOS represents an intermediate result unit containing logic lines. It inherits from the IntermediateResultUnit class..
+description: The class LogicLinesUnit of DDN iOS represents an intermediate result unit containing logic lines. It inherits from the IntermediateResultUnit class.
 keywords: logic lines, intermediate result unit, objective-c, swift
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
@@ -33,7 +33,7 @@ class LogicLinesUnit: IntermediateResultUnit
 
 | Methods | Description |
 | ---------- | ----------- |
-| [`getLogicLines`](#getlogiclines) | Get an array of [`LineSegment`]({{site.dcv_android_api}}core/basic-structures/line-segment.html) as the logic lines. |
+| [`getLogicLines`](#getlogiclines) | Get an array of [`LineSegment`]({{site.dcv_ios_api}}core/basic-structures/line-segment.html) as the logic lines. |
 | [`getCount`](#getcount) | Get the number of logic lines. |
 | [`getLogicLine`](#getlogicline) | Get a logic line. |
 | [`removeAllLogicLines`](#removealllogiclines) | Remove all logic lines. |
@@ -160,12 +160,12 @@ Adds a logic line.
 >
 >1. 
 ```objc
--(NSInteger)addLogicLine:(DSLineSegment*)line
+-(NSInteger)addLogicLine:(DSLineSegment*)logicLine
    matrixToOriginalImage:(CGAffineTransform)matrixToOriginalImage;
 ```
 2. 
 ```swift
-func addLogicLine(_ line: LineSegment, matrixToOriginalImage: CGAffineTransform) -> Int
+func addLogicLine(_ logicLine: LineSegment, matrixToOriginalImage: CGAffineTransform) -> Int
 ```
 
 **Parameters**
@@ -188,12 +188,12 @@ Sets the logic line at the specified index.
 >1. 
 ```objc
 -(NSInteger)setLogicLine:(NSInteger)index
-                    line:(DSLineSegment*)line
+               logicLine:(DSLineSegment*)logicLine
    matrixToOriginalImage:(CGAffineTransform)matrixToOriginalImage;
 ```
 2. 
 ```swift
-func setLogicLine(_ index: Int, line: LineSegment, matrixToOriginalImage: CGAffineTransform) -> Int
+func setLogicLine(_ index: Int, logicLine: LineSegment, matrixToOriginalImage: CGAffineTransform) -> Int
 ```
 
 **Parameters**

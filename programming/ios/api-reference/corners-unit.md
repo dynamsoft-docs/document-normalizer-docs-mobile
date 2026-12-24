@@ -33,7 +33,7 @@ class CornersUnit : IntermediateResultUnit
 
 | Methods | Description |
 | ---------- | ----------- |
-| [`getCorners`](#getcorners) | Get an array of corners. It includes all corners that participate quadrilaterals assembling. |
+| [`getCorners`](#getcorners) | Get an array of corners. It includes all corners that participate in assembling quadrilaterals. |
 | [`getCount`](#getcount) | Get the number of corners. |
 | [`getCorner`](#getcorner) | Get a corner. |
 | [`removeAllCorners`](#removeallcorners) | Remove all corners. |
@@ -47,7 +47,7 @@ The following methods are inherited from class [`DSIntermediateResultUnit`]({{ s
 
 ### getCorners
 
-Get an array of `DSCorner` that represent all the assembled corners. The corners will participate assembling.
+Get an array of `DSCorner` that represent all the assembled corners. The corners will participate in assembling quadrilaterals.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -152,7 +152,7 @@ func removeCorner(_ index: Int) -> Int
 
 **Return Value**
 
-The index of the removed corner.
+Returns the `ErrorCode` if failed. Otherwise, returns 0.
 
 ### addCorner
 

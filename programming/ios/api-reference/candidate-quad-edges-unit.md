@@ -33,7 +33,7 @@ class CandidateQuadEdgesUnit: IntermediateResultUnit
 
 | Methods | Description |
 | ------- | ----------- |
-| [`getCandidateQuadEdges`](#getcandidatequadedges) | Get an array of edges. It includes all edges that candidate quadrilaterals assembling. |
+| [`getCandidateQuadEdges`](#getcandidatequadedges) | Get an array of edges. It includes all edges that take part in assembling candidate quadrilaterals. |
 | [`getCount`](#getcount) | Get the number of edges. |
 | [`getCandidateQuadEdge`](#getcandidatequadedge) | Get an edge. |
 | [`removeAllCandidateQuadEdges`](#removeallcandidatequadedges) | Remove all edges. |
@@ -47,7 +47,7 @@ The following methods are inherited from class [`DSIntermediateResultUnit`]({{ s
 
 ### getCandidateQuadEdges
 
-Get an array of edges. It includes all edges that candidate quadrilaterals assembling.
+Get an array of edges. It includes all edges that take part in assembling candidate quadrilaterals.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -59,7 +59,7 @@ Get an array of edges. It includes all edges that candidate quadrilaterals assem
 ```
 2. 
 ```swift
-func getCandidateQuadEdges() -> [DSEdge]?
+func getCandidateQuadEdges() -> [Edge]?
 ```
 
 **Return Value**
@@ -101,7 +101,7 @@ Get the `DSEdge` object at the specified index.
 ```
 2. 
 ```swift
-func getCandidateQuadEdge(_ index: Int) -> DSEdge?
+func getCandidateQuadEdge(_ index: Int) -> Edge?
 ```
 
 **Parameters**
@@ -169,7 +169,7 @@ Add an edge.
 ```
 2. 
 ```swift
-func addCandidateQuadEdge(_ edge: DSEdge, matrixToOriginalImage: CGAffineTransform) -> NSInteger
+func addCandidateQuadEdge(_ edge: Edge, matrixToOriginalImage: CGAffineTransform) -> NSInteger
 ```
 
 **Parameters**
@@ -198,7 +198,7 @@ Set the `DSEdge` object at the specified index.
 ```
 2. 
 ```swift
-func setCandidateQuadEdge(_ index: Int, edge: DSEdge, matrixToOriginalImage: CGAffineTransform) -> NSInteger
+func setCandidateQuadEdge(_ index: Int, edge: Edge, matrixToOriginalImage: CGAffineTransform) -> NSInteger
 ```
 
 **Parameters**

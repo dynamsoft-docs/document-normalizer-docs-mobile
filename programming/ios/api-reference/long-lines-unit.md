@@ -148,7 +148,7 @@ func removeLongLine(_ index: Int) -> Int
 
 **Parameters**
 
-The index of the long line to be removed.
+`[in] index`: The index of the long line to be removed.
 
 **Return Value**
 

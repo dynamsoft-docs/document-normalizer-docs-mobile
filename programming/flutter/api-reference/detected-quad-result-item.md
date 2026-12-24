@@ -24,11 +24,11 @@ class DetectedQuadResultItem extends CapturedResultItem
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
-| [`location`](#location) | *Quadrilateral* | A Quadrilateral object as the location of current object. |
+| [`location`](#location) | *Quadrilateral* | A Quadrilateral object as the location of the current object. |
 | [`confidenceAsDocumentBoundary`](#confidenceasdocumentboundary) | *int* | The confidence score of the detected quadrilateral's boundary, measuring the certainty that the detected quadrilateral represents the boundary of a document. |
 | [`crossVerificationStatus`](#crossverificationstatus) | *EnumCrossVerificationStatus* | The cross verification status of the result item. |
 
-The following methods are inherited from [`CapturedResultItem`]({{ site.dcv_flutter_api }}core/captured-result-item.html).
+The following properties are inherited from [`CapturedResultItem`]({{ site.dcv_flutter_api }}core/captured-result-item.html).
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
