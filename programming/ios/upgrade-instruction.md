@@ -20,10 +20,10 @@ Here are some of the main actions you may take:
 Since the SDK architecture has changed, you have to change your `Podfile` to include the following libraries:
 
 ```sh
-pod 'DynamsoftDocumentNormalizerBundle','{version-number}'
+pod 'DynamsoftDocumentNormalizerBundle','2.2.1101'
 ```
 
->Note: Please view [user guide](user-guide.md#add-the-xcframeworks-via-cocoapods) for the most up-to-date version number.
+>Note: 2.2.1101 is the last 2.x version. For version 3, see the [user guide](user-guide.md#add-the-xcframeworks-via-cocoapods).
 
 ### Migrate from Class DynamsoftDocumentNormalizer to Class DSCaptureVisionRouter
 
@@ -50,25 +50,21 @@ You should now utilize the provided multiple `capture` API methods instead of th
 >
 >1. 
 ```objc
-- (nullable DSCapturedResult *)captureFromFile:(NSString *)file
-                              templateName:(nonnull NSString*)templateName
-                                     error:(NSError *_Nullable *_Nullable)error;
-- (nullable DSCapturedResult *)captureFromFileBytes:(NSData *)fileBytes
-                                              templateName:(nonnull NSString*)templateName
-                                                     error:(NSError *_Nullable *_Nullable)error;
-- (nullable DSCapturedResult *)captureFromBuffer:(DSImageData *)buffer
-                                templateName:(nonnull NSString*)templateName
-                                       error:(NSError * _Nullable * _Nullable)error;
-- (nullable DSCapturedResult *)captureFromImage:(UIImage *)image
-                                templateName:(nonnull NSString*)templateName
-                                        error:(NSError *_Nullable *_Nullable)error;
+- (DSCapturedResult *)captureFromFile:(NSString *)file
+                         templateName:(NSString *)templateName;
+- (DSCapturedResult *)captureFromFileBytes:(NSData *)fileBytes
+                              templateName:(NSString *)templateName;
+- (DSCapturedResult *)captureFromBuffer:(DSImageData *)buffer
+                           templateName:(NSString *)templateName;
+- (DSCapturedResult *)captureFromImage:(UIImage *)image
+                          templateName:(NSString *)templateName;
 ```
 2. 
 ```swift
-func captureFromFile(_ file:String, templateName:String) throws -> CapturedResult
-func captureFromFileBytes(_ fileBytes:Data, templateName:String) throws -> CapturedResult
-func captureFromBuffer(_ buffer:DSImageData, templateName:String) throws -> CapturedResult
-func captureFromImage(_ image:UIImage, templateName:String) throws -> CapturedResult
+func captureFromFile(_ file:String, templateName:String) -> CapturedResult
+func captureFromFileBytes(_ fileBytes:Data, templateName:String) -> CapturedResult
+func captureFromBuffer(_ buffer:ImageData, templateName:String) -> CapturedResult
+func captureFromImage(_ image:UIImage, templateName:String) -> CapturedResult
 ```
 
 #### Batch Image Processing
@@ -97,15 +93,16 @@ The DCV architecture allows you to conveniently and continuously obtain frames f
     [super viewDidLoad];
     [self setUpCamera];
     [self setUpCvr];
-    _implementCapture = false;
-    [self setUpUI];
 }
 - (void)viewWillAppear:(BOOL)animated
 {
     [super viewWillAppear:animated];
     [_dce open];
-    NSError *cvrError;
-    [_cvr startCapturing:DSPresetTemplateDetectAndNormalizeDocument error:&cvrError];
+    [_cvr startCapturing:DSPresetTemplateDetectAndNormalizeDocument completionHandler:^(BOOL isSuccess, NSError * _Nullable error) {
+        if (!isSuccess) {
+            NSLog(@"%@", error.localizedDescription);
+        }
+    }];
 }
 - (void)viewWillDisappear:(BOOL)animated
 {
@@ -117,7 +114,6 @@ The DCV architecture allows you to conveniently and continuously obtain frames f
     _cameraView = [[DSCameraView alloc] initWithFrame:self.view.bounds];
     [_cameraView setAutoresizingMask:UIViewAutoresizingFlexibleWidth];
     [self.view addSubview:_cameraView];
-    [_cameraView addSubview:_captureButton];
     _dce = [[DSCameraEnhancer alloc] init];
     [_dce setCameraView:_cameraView];
     DSDrawingLayer * layer = [_cameraView getDrawingLayer:DSDrawingLayerIdDDN];
@@ -126,16 +122,12 @@ The DCV architecture allows you to conveniently and continuously obtain frames f
 - (void)setUpCvr
 {
     _cvr = [[DSCaptureVisionRouter alloc] init];
-    _allCornersInOneScan = [[NSMutableArray alloc] init];
     NSError *cvrError;
     [_cvr setInput:_dce error:&cvrError];
     [_cvr addResultReceiver:self];
     DSMultiFrameResultCrossFilter *filter = [[DSMultiFrameResultCrossFilter alloc] init];
     [filter enableResultCrossVerification:DSCapturedResultItemTypeNormalizedImage isEnabled:true];
     [_cvr addResultFilter:filter];
-}
-- (void)setUpUI {
-    [self.view addSubview:self.captureButton];
 }
 -(void)onNormalizedImagesReceived:(DSNormalizedImagesResult *)result
 {
@@ -153,12 +145,15 @@ class ViewController: UIViewController, CapturedResultReceiver {
         super.viewDidLoad()
         setUpCamera()
         setUpDCV()
-        addCaptureButton()
     }
     override func viewWillAppear(_ animated: Bool) {
         super.viewWillAppear(animated)
         dce.open()
-        try? cvr.startCapturing(PresetTemplate.detectAndNormalizeDocument.rawValue)
+        cvr.startCapturing(PresetTemplate.detectAndNormalizeDocument.rawValue) { isSuccess, error in
+            if let error = error, !isSuccess {
+                print(error.localizedDescription)
+            }
+        }
     }
     override func viewWillDisappear(_ animated: Bool) {
         super.viewWillDisappear(animated)
@@ -178,7 +173,7 @@ class ViewController: UIViewController, CapturedResultReceiver {
     func setUpDCV() {
         cvr = CaptureVisionRouter()
         try? cvr.setInput(dce)
-        try? cvr.addResultReceiver(self)
+        cvr.addResultReceiver(self)
     }
     func onNormalizedImagesReceived(_ result: NormalizedImagesResult) {
         // Add your code to do when NormalizedImagesResult is received.

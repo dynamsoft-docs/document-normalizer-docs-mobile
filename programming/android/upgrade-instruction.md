@@ -21,11 +21,11 @@ Since the SDK architecture has changed, you have to change your `build.gradle` t
 
 ```groovy
 dependencies {
-    implementation 'com.dynamsoft:dynamsoftdocumentnormalizerbundle:{version-number}'
+    implementation 'com.dynamsoft:dynamsoftdocumentnormalizerbundle:2.2.1100'
 }
 ```
 
->Note: Please view [user guide](user-guide.md#add-the-sdk) for the most up-to-date version number.
+>Note: 2.2.1100 is the last 2.x version. For version 3, see the [user guide](user-guide.md#add-the-sdk).
 
 ### Migrate from Class DocumentNormalizer to Class CaptureVisionRouter
 
@@ -47,10 +47,10 @@ The parameter system has been restructured and the template you used for v1.x ca
 You should now utilize the provided `capture` API methods instead of the previous `detectQuad` and `normalize` API methods. These `capture` API methods directly return results for boundary detection or document normalization.
 
 ```java
-CapturedResult capture(String filePath, String templateName) throws CaptureVisionRouterException
-CapturedResult capture(byte[] fileBytes, String templateName) throws CaptureVisionRouterException 
-CapturedResult capture(Bitmap bitmap, String templateName) throws CaptureVisionRouterException 
-CapturedResult capture(ImageData imageData, String templateName) throws CaptureVisionRouterException 
+CapturedResult capture(String filePath, String templateName)
+CapturedResult capture(byte[] fileBytes, String templateName)
+CapturedResult capture(Bitmap bitmap, String templateName)
+CapturedResult capture(ImageData imageData, String templateName)
 ```
 
 #### Batch Image Processing
@@ -104,10 +104,19 @@ public class MainActivity extends AppCompatActivity {
         super.onResume();
         try {
             mCamera.open();
-            mRouter.startCapturing(EnumPresetTemplate.PT_DETECT_AND_NORMALIZE_DOCUMENT);
-        } catch (CameraEnhancerException | CaptureVisionRouterException e) {
+        } catch (CameraEnhancerException e) {
             e.printStackTrace();
         }
+        mRouter.startCapturing(EnumPresetTemplate.PT_DETECT_AND_NORMALIZE_DOCUMENT, new CompletionListener() {
+            @Override
+            public void onSuccess() {
+            }
+
+            @Override
+            public void onFailure(int errorCode, String errorString) {
+                Log.e("MainActivity", "onFailure: " + errorString);
+            }
+        });
     }
 
     @Override
