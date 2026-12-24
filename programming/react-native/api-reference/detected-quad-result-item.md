@@ -25,15 +25,15 @@ interface DetectedQuadResultItem extends CapturedResultItem
 | Property | Type | Description |
 | -------- | ---- | ----------- |
 | [`location`](#location) | *Quadrilateral* | A Quadrilateral object as the location of the current object. |
-| [`confidenceAsDocumentBoundary`](#confidenceasdocumentboundary) | *int* | The confidence score of the detected quadrilateral's boundary, measuring the certainty that the detected quadrilateral represents the boundary of a document. |
+| [`confidenceAsDocumentBoundary`](#confidenceasdocumentboundary) | *number* | The confidence score of the detected quadrilateral's boundary, measuring the certainty that the detected quadrilateral represents the boundary of a document. |
 | [`crossVerificationStatus`](#crossverificationstatus) | *EnumCrossVerificationStatus* | The cross verification status of the result item. |
 
 The following properties are inherited from [`CapturedResultItem`]({{ site.dcv_react_native_api }}core/captured-result-item.html).
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
-| [`targetROIDefName`]({{ site.dcv_react_native_api }}core/captured-result-item.html#targetroidefname) | *String* | The name of the target region of interest (ROI) where the captured result was found. |
-| [`taskName`]({{ site.dcv_react_native_api }}core/captured-result-item.html#taskname) | *String* | The name of the recognition task that produced the CapturedResultItem. |
+| [`targetROIDefName`]({{ site.dcv_react_native_api }}core/captured-result-item.html#targetroidefname) | *string* | The name of the target region of interest (ROI) where the captured result was found. |
+| [`taskName`]({{ site.dcv_react_native_api }}core/captured-result-item.html#taskname) | *string* | The name of the recognition task that produced the CapturedResultItem. |
 | [`type`]({{ site.dcv_react_native_api }}core/captured-result-item.html#type) | [*EnumCapturedResultItemType*]({{ site.dcv_react_native_api }}core/enum/captured-result-item-type.html) | The type of the captured result item. |
 
 ### location

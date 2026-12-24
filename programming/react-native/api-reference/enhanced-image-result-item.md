@@ -27,12 +27,12 @@ interface EnhancedImageResultItem extends CapturedResultItem
 | [`imageData`](#imagedata) | *ImageData* | An `ImageData` object as the enhanced image. |
 | [`originalToLocalMatrix`](#originaltolocalmatrix) | *Array\<number\>* | The transformation matrix from the original image coordinate system to the local coordinate system. |
 
-The following methods are inherited from [`CapturedResultItem`]({{ site.dcv_react_native_api }}core/captured-result-item.html).
+The following properties are inherited from [`CapturedResultItem`]({{ site.dcv_react_native_api }}core/captured-result-item.html).
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
-| [`targetROIDefName`]({{ site.dcv_react_native_api }}core/captured-result-item.html#targetroidefname) | *String* | The name of the target region of interest (ROI) where the captured result was found. |
-| [`taskName`]({{ site.dcv_react_native_api }}core/captured-result-item.html#taskname) | *String* | The name of the recognition task that produced the CapturedResultItem. |
+| [`targetROIDefName`]({{ site.dcv_react_native_api }}core/captured-result-item.html#targetroidefname) | *string* | The name of the target region of interest (ROI) where the captured result was found. |
+| [`taskName`]({{ site.dcv_react_native_api }}core/captured-result-item.html#taskname) | *string* | The name of the recognition task that produced the CapturedResultItem. |
 | [`type`]({{ site.dcv_react_native_api }}core/captured-result-item.html#type) | [*EnumCapturedResultItemType*]({{ site.dcv_react_native_api }}core/enum/captured-result-item-type.html) | The type of the captured result item. |
 
 ### imageData

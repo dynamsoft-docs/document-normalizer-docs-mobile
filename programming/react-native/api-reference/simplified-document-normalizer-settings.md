@@ -27,13 +27,13 @@ interface SimplifiedDocumentNormalizerSettings
 | [`grayscaleTransformationModes`](#grayscaletransformationmodes) | *Array\<EnumGrayscaleTransformationMode\>* | An array of GrayscaleTransformationMode. It controls whether to detect the inverted document boundary. |
 | [`grayscaleEnhancementModes`](#grayscaleenhancementmodes) | *Array\<EnumGrayscaleEnhancementMode\>* | An array of GrayscaleEnhancementModes. |
 | [`colourMode`](#colourmode) | *[EnumImageColourMode](enum/image-colour-mode.md)* | The colour mode of the normalized image. |
-| [`pageSize`](#pagesize) | *Size* | The page size. |
-| [`brightness`](#brightness) | *int* | The brightness. |
-| [`contrast`](#contrast) | *int* | The contrast. |
-| [`maxThreadsInOneTask`](#maxthreadsinonetask) | *int* | The maximum number of threads in one task. |
-| [`scaleDownThreshold`](#scaledownthreshold) | *int* | The scale down threshold. |
-| [`minQuadrilateralAreaRatio`](#minquadrilateralarearatio) | *int* | The minimum ratio between the target document area and the total image area. Only those exceeding this value will be output (measured in percentages). |
-| [`expectedDocumentsCount`](#expecteddocumentscount) | *int* | The number of documents expected to be detected. |
+| [`pageSize`](#pagesize) | *[number, number]* | The page size. |
+| [`brightness`](#brightness) | *number* | The brightness. |
+| [`contrast`](#contrast) | *number* | The contrast. |
+| [`maxThreadsInOneTask`](#maxthreadsinonetask) | *number* | The maximum number of threads in one task. |
+| [`scaleDownThreshold`](#scaledownthreshold) | *number* | The scale down threshold. |
+| [`minQuadrilateralAreaRatio`](#minquadrilateralarearatio) | *number* | The minimum ratio between the target document area and the total image area. Only those exceeding this value will be output (measured in percentages). |
+| [`expectedDocumentsCount`](#expecteddocumentscount) | *number* | The number of documents expected to be detected. |
 
 ### grayscaleTransformationModes
 
