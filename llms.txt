@@ -40,5 +40,5 @@ This documentation covers the Document Normalizer module of Dynamsoft Capture Vi
 
 ## Pages
 
-{% for article in site.pages %}{% if article.title and article.url != '/search.html' %}{% unless article.ignore or article.url contains '/normalized-image' or article.url contains '/detected-quads-result' %}- [{{article.title}}](https://www.dynamsoft.com{{ article.url | relative_url | replace: '.html', '.md' }}): {{ article.description }}{% endunless %}{% endif %}
+{% for article in site.pages %}{% if article.title and article.url != '/search.html' %}{% unless article.ignore %}- [{{article.title}}](https://www.dynamsoft.com{{ article.url | relative_url | replace: '.html', '.md' }}): {{ article.description }}{% endunless %}{% endif %}
 {% endfor %}
