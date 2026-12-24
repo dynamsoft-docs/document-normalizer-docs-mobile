@@ -1,18 +1,18 @@
 ---
 layout: default-layout
-title: ImageColourMode - Dynamsoft Capture Vision React Native
-description: The enumeration ImageColourMode of Dynamsoft Capture Vision React Native defines the colour mode of the enhanced image.
+title: EnumImageColourMode - Dynamsoft Capture Vision React Native
+description: The enumeration EnumImageColourMode of Dynamsoft Capture Vision React Native defines the colour mode of the enhanced image.
 keywords: colour mode, binary, grayscale, colour
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
 noTitleIndex: true
-breadcrumbText: ImageColourMode
+breadcrumbText: EnumImageColourMode
 codeAutoHeight: true
 ---
 
 # EnumImageColourMode
 
-`ImageColourMode` defines the colour mode of the enhanced image.
+`EnumImageColourMode` defines the colour mode of the enhanced image.
 
 ## Definition
 
