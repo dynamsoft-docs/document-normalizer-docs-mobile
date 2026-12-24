@@ -10,16 +10,16 @@ noTitleIndex: true
 
 # DeskewedImageResultItem
 
-The `DeskewedImageResultItem` class is an extension of [`CapturedResultItem`]({{ site.dcv_maui_api }}core/basic-structures/captured-result-item.html) that represents a deskewed image. This is the most basic unit of the deskewed image result, one of the captured result types that the Capture Vision Router can output. 
+The `DeskewedImageResultItem` class is an extension of [`CapturedResultItem`]({{ site.dcv_maui_api }}core/captured-result-item.html) that represents a deskewed image. This is the most basic unit of the deskewed image result, one of the captured result types that the Capture Vision Router can output. 
 
 ## Definition
 
-*Namespace:* com.dynamsoft.ddn
+*Namespace:* Dynamsoft.DocumentNormalizer.Maui
 
-*Assembly:* DynamsoftCaptureVisionBundle.aar
+*Assembly:* Dynamsoft.CaptureVisionBundle.Maui
 
 ```csharp
-class DeskewedImageResultItem extends CapturedResultItem
+class DeskewedImageResultItem : CapturedResultItem
 ```
 
 ## Properties
@@ -41,7 +41,7 @@ The following properties are inherited from [`CapturedResultItem`]({{ site.dcv_m
 
 ### ImageData
 
-Represents an [`ImageData`]({{ site.dcv_maui_api }}core/basic-structures/image-data.html) object for the deskewed image.
+Represents an [`ImageData`]({{ site.dcv_maui_api }}core/image-data.html) object for the deskewed image.
 
 ```csharp
 ImageData ImageData { get; }
@@ -49,15 +49,15 @@ ImageData ImageData { get; }
 
 ### SourceDeskewQuad
 
-Represents the soure [Quadrilateral]({{ site.dcv_maui_api }}core/basic-structures/quadrilateral.html) that used to deskew the image.
+Represents the source [Quadrilateral]({{ site.dcv_maui_api }}core/quadrilateral.html) that is used to deskew the image.
 
 ```csharp
-Quadrilateral Location { get; }
+Quadrilateral SourceDeskewQuad { get; }
 ```
 
 ### CrossVerificationStatus
 
-Represents the cross verification status of the result item. The cross verification status determines whether the result item is approved by the multi-frame cross verification mechanism. If approved, the cross verification status is `CVS_PASSED`. Otherwise, it is `CVS_FAILED`.
+Represents the cross verification status of the result item. The cross verification status determines whether the result item is approved by the multi-frame cross verification mechanism. If approved, the cross verification status is `Passed`. Otherwise, it is `Failed`. The value `NotVerified` means that no verification took place.
 
 ```csharp
 EnumCrossVerificationStatus CrossVerificationStatus { get; }

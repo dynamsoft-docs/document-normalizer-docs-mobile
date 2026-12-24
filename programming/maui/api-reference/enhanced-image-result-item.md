@@ -10,16 +10,16 @@ noTitleIndex: true
 
 # EnhancedImageResultItem
 
-The `EnhancedImageResultItem` class is an extension of [`CapturedResultItem`]({{ site.dcv_maui_api }}core/basic-structures/captured-result-item.html) that represents an enhanced image. This is the most basic unit of the enhanced image result, one of the captured result types that the Capture Vision Router can output. 
+The `EnhancedImageResultItem` class is an extension of [`CapturedResultItem`]({{ site.dcv_maui_api }}core/captured-result-item.html) that represents an enhanced image. This is the most basic unit of the enhanced image result, one of the captured result types that the Capture Vision Router can output. 
 
 ## Definition
 
-*Namespace:* com.dynamsoft.ddn
+*Namespace:* Dynamsoft.DocumentNormalizer.Maui
 
-*Assembly:* DynamsoftCaptureVisionBundle.aar
+*Assembly:* Dynamsoft.CaptureVisionBundle.Maui
 
 ```csharp
-class EnhancedImageResultItem extends CapturedResultItem
+class EnhancedImageResultItem : CapturedResultItem
 ```
 
 ## Properties
@@ -39,7 +39,7 @@ The following properties are inherited from [`CapturedResultItem`]({{ site.dcv_m
 
 ### ImageData
 
-Returns an [`ImageData`]({{ site.dcv_maui_api }}core/basic-structures/image-data.html) object for the enhanced image.
+Returns an [`ImageData`]({{ site.dcv_maui_api }}core/image-data.html) object for the enhanced image.
 
 ```csharp
 ImageData ImageData { get; }
