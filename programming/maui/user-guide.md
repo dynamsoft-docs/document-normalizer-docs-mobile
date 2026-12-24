@@ -45,14 +45,14 @@ noTitleIndex: true
 
 - Supported OS: **Android 5.0** (API Level 21) or higher.
 - Supported ABI: **armeabi-v7a**, **arm64-v8a**, **x86** and **x86_64**.
-- Development Environment: Visual Studio 2022 recommended.
-- JDK: 1.8+
+- Development Environment: Visual Studio 2026 or Visual Studio Code with the .NET MAUI extension.
+- JDK: 17 or later.
 
 ### iOS
 
 - Supported OS: **iOS 13.0** or higher.
 - Supported ABI: **arm64** and **x86_64**.
-- Development Environment: Visual Studio 2022 for Mac and Xcode 14.3+ recommended.
+- Development Environment: Xcode 26 or later.
 
 ## Installation
 
@@ -71,7 +71,7 @@ You need to add the library via the project file and complete additional steps f
         ...
         <ItemGroup>
             ...
-            <PackageReference Include="Dynamsoft.CaptureVisionBundle.Maui" Version="3.4.1200" />
+            <PackageReference Include="Dynamsoft.CaptureVisionBundle.Maui" Version="3.6.6000" />
         </ItemGroup>
     </Project>
     ```
@@ -279,6 +279,15 @@ public static class MauiProgram
            });
        }
    }
+   ```
+
+4. In **AppShell.xaml**, set `CameraPage` as the start page:
+
+   ```xml
+   <ShellContent
+       Title="Home"
+       ContentTemplate="{DataTemplate local:CameraPage}"
+       Route="CameraPage" />
    ```
 
 ### Add an EditorPage for Detected Boundary Editing
