@@ -109,7 +109,7 @@ The DCV architecture allows you to conveniently and continuously obtain frames f
 }
 - (void)viewWillDisappear:(BOOL)animated
 {
-    [super viewWillAppear:animated];
+    [super viewWillDisappear:animated];
     [_dce close];
 }
 - (void)setUpCamera
@@ -129,17 +129,17 @@ The DCV architecture allows you to conveniently and continuously obtain frames f
     _allCornersInOneScan = [[NSMutableArray alloc] init];
     NSError *cvrError;
     [_cvr setInput:_dce error:&cvrError];
-    [_cvr addResultReceiver:self error:&cvrError];
+    [_cvr addResultReceiver:self];
     DSMultiFrameResultCrossFilter *filter = [[DSMultiFrameResultCrossFilter alloc] init];
     [filter enableResultCrossVerification:DSCapturedResultItemTypeNormalizedImage isEnabled:true];
-    [_cvr addResultFilter:filter error:&cvrError];
+    [_cvr addResultFilter:filter];
 }
 - (void)setUpUI {
     [self.view addSubview:self.captureButton];
 }
 -(void)onNormalizedImagesReceived:(DSNormalizedImagesResult *)result
 {
-   // Add your code to do when NormalizedImagesResult is receive.
+   // Add your code to do when NormalizedImagesResult is received.
 }
 @end
 ```
@@ -181,7 +181,7 @@ class ViewController: UIViewController, CapturedResultReceiver {
         try? cvr.addResultReceiver(self)
     }
     func onNormalizedImagesReceived(_ result: NormalizedImagesResult) {
-        // Add your code to do when NormalizedImagesResult is receive.
+        // Add your code to do when NormalizedImagesResult is received.
     }
 }
 ```

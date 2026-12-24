@@ -36,7 +36,7 @@ The following methods are inherited from [`CapturedResultItem`]({{ site.dcv_andr
 | Method | Description |
 | ------ | ----------- |
 | [`getType`]({{ site.dcv_android_api }}core/basic-structures/captured-result-item.html#gettype) | Returns the type of the captured result item, indicating what kind of data it represents. |
-| [`getReferencedItem`]({{ site.dcv_android_api }}core/basic-structures/captured-result-item.html#getreferenceditem) | Returns a property of type `CapturedResultItem` that represents a reference to another captured result item. |
+| [`getReferenceItem`]({{ site.dcv_android_api }}core/basic-structures/captured-result-item.html#getreferenceitem) | Returns a property of type `CapturedResultItem` that represents a reference to another captured result item. |
 | [`getTargetROIDefName`]({{ site.dcv_android_api }}core/basic-structures/captured-result-item.html#gettargetroidefname) | Returns the name of the [`TargetROIDef`]({{ site.dcv_parameters_reference }}target-roi-def/) object which includes a task that generated the result. |
 | [`getTaskName`]({{ site.dcv_android_api }}core/basic-structures/captured-result-item.html#gettaskname) | Returns the name of the task that generated the result. |
 

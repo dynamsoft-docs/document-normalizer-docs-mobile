@@ -27,7 +27,7 @@ class ProcessedDocumentResult
 | Methods | Description |
 | ---------- | ----------- |
 | [`getDeskewedImageResultItems`](#getdeskewedimageresultitems) | Gets the deskew images with an array of [`DeskewedImageResultItem`](deskewed-image-result-item.md). |
-| [`getDetectedQuadResultItems`](#getdetectedquadresultitems) | Gets the detected boundaries with an array of [`DetectedImageResultItem`](detected-image-result-item.md). |
+| [`getDetectedQuadResultItems`](#getdetectedquadresultitems) | Gets the detected boundaries with an array of [`DetectedQuadResultItem`](detected-quad-result-item.md). |
 | [`getEnhancedImageResultItems`](#getenhancedimageresultitems) | Gets the enhanced images with an array of [`EnhancedImageResultItem`](enhanced-image-result-item.md). |
 
 The following methods are inherited from [`CapturedResultBase`]({{ site.dcv_android_api }}core/basic-structures/captured-result-base.html):

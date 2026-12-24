@@ -541,16 +541,16 @@ override func viewWillDisappear(_ animated: Bool) {
 
 ### Configure Camera Permissions
 
-Add **Privacy - Camera Usage Description** to the `info.plist` of your project to request camera permission. An easy way to do this is to access your project settings, go to *Info* and then add this Privacy property to the iOS target properties list.
+Add **Privacy - Camera Usage Description** to the `Info.plist` of your project to request camera permission. An easy way to do this is to access your project settings, go to *Info* and then add this Privacy property to the iOS target properties list.
 
 ### Additional Steps for iOS 12.x or Lower Versions
 
 If your iOS version is 12.x or lower, please add the following additional steps:
 
 1. Remove the methods `application:didDiscardSceneSessions:` and `application:configurationForConnectingSceneSession:options:` from your `AppDelegate` file.
-2. Remove the `SceneDelegate.Swift` file (`SceneDelegate.h` & `SceneDelegate.m` for Objective-C).
+2. Remove the `SceneDelegate.swift` file (`SceneDelegate.h` & `SceneDelegate.m` for Objective-C).
 3. Remove the `Application Scene Manifest` from your Info.plist file.
-4. Declaire the window in your `AppDelegate.Swift` file (`AppDelegate.h` for Objective-C).
+4. Declare the window in your `AppDelegate.swift` file (`AppDelegate.h` for Objective-C).
 
    <div class="sample-code-prefix"></div>
    >- Objective-C
