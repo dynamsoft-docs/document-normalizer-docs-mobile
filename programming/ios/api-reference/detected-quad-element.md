@@ -34,6 +34,7 @@ class DetectedQuadElement: RegionObjectElement
 | Methods | Description |
 | ------- | ----------- |
 | [`getConfidenceAsDocumentBoundary`](#getconfidenceasdocumentboundary) | Returns the confidence score of the detected quadrilateral's boundary, measuring the certainty that the detected quadrilateral represents the boundary of a document. |
+| [`setLocation`](#setlocation) | Sets the location of the detected quadrilateral. |
 
 The following methods are inherited from class [`DSRegionObjectElement`]({{ site.dcv_ios_api }}core/intermediate-results/region-object-element.html).
 
@@ -53,5 +54,30 @@ Returns the confidence score of the detected quadrilateral's boundary, measuring
 ```
 2. 
 ```swift
-func getConfidenceAsDocumentBoundary() -> Int
+func getConfidenceAsDocumentBoundary() -> UInt
 ```
+
+## setLocation
+
+Sets the location of the detected quadrilateral.
+
+<div class="sample-code-prefix"></div>
+>- Objective-C
+>- Swift
+>
+>1. 
+```objc
+- (NSInteger)setLocation:(DSQuadrilateral *)location;
+```
+2. 
+```swift
+func setLocation(_ location: Quadrilateral) -> Int
+```
+
+**Parameters**
+
+`location`: The location of the detected quadrilateral.
+
+**Return Value**
+
+Returns 0 if successful, otherwise an error code.

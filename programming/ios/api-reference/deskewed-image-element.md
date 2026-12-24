@@ -33,12 +33,9 @@ class DeskewedImageElement : RegionObjectElement
 
 | Methods | Description |
 | ------- | ----------- |
+| [`getImageData`](#getimagedata) | Returns the image data of the deskewed image. |
 | [`setImageData`](#setimagedata) | Sets the image data of the deskewed image with a `DSImageData` object. |
-
-
-| Attributes | Type | Description |
-| ---------- | ---- | ----------- |
-| [`sourceDeskewQuad`](#sourcedeskewquad) | *DSQuadrilateral \** | The quadrilateral from which you get the deskewed image result item. |
+| [`getSourceDeskewQuad`](#getsourcedeskewquad) | Returns the quadrilateral from which you get the deskewed image. |
 
 The following methods are inherited from class [`DSRegionObjectElement`]({{ site.dcv_ios_api }}core/intermediate-results/region-object-element.html).
 
@@ -58,7 +55,7 @@ Returns `DSImageData` object as the image data of a deskewed image.
 ```
 2. 
 ```swift
-func getImageData() -> DSImageData?
+func getImageData() -> ImageData?
 ```
 
 ### setImageData
@@ -71,16 +68,16 @@ Sets the image data of the deskewed image with a `DSImageData` object.
 >
 >1. 
 ```objc
-- (void)setImageData:(nullable DSImageData *)imageData;
+- (void)setImageData:(DSImageData *)imageData;
 ```
 2. 
 ```swift
-func setImageData(_ imageData: ImageData?)
+func setImageData(_ imageData: ImageData)
 ```
 
-### sourceDeskewQuad
+### getSourceDeskewQuad
 
-The quadrilateral from which you get the deskewed image result item.
+Returns the quadrilateral from which you get the deskewed image result item.
 
 <div class="sample-code-prefix"></div>
 >- Objective-C
@@ -88,9 +85,9 @@ The quadrilateral from which you get the deskewed image result item.
 >
 >1. 
 ```objc
-- (void)setImageData:(nullable DSImageData *)imageData;
+- (DSQuadrilateral *)getSourceDeskewQuad;
 ```
 2. 
 ```swift
-func setImageData(_ imageData: ImageData?)
+func getSourceDeskewQuad() -> Quadrilateral
 ```
