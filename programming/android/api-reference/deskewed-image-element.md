@@ -26,7 +26,7 @@ class DeskewedImageElement extends RegionObjectElement
 
 | Methods | Description |
 | ---------- | ----------- |
-| [`setImageData`](#setimagedata) | Sets the image data of the deskewed image with a `DSImageData` object. |
+| [`setImageData`](#setimagedata) | Sets the image data of the deskewed image with an `ImageData` object. |
 | [`getSourceDeskewQuad`](#getsourcedeskewquad) | Returns the quadrilateral from which you get the deskewed image result item. |
 
 The following methods are inherited from class [`RegionObjectElement`]({{ site.dcv_android_api }}core/intermediate-results/region-object-element.html).
@@ -35,10 +35,10 @@ The following methods are inherited from class [`RegionObjectElement`]({{ site.d
 
 ### setImageData
 
-Gets an [`ImageData`]({{site.dcv_android_api}}core/basic-structures/image-data.html) object as the deskewed image.
+Sets an [`ImageData`]({{site.dcv_android_api}}core/basic-structures/image-data.html) object as the deskewed image.
 
 ```java
-void setImageData(ImageData imageData);
+int setImageData(ImageData imageData);
 ```
 
 **Parameters**

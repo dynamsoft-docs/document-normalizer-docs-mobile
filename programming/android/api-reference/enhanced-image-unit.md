@@ -1,16 +1,16 @@
 ---
 layout: default-layout
-title: EnhancedImagesUnit - Dynamsoft Document Normalizer Android SDK API Reference
-description: The class EnhancedImagesUnit represents an intermediate result unit whose type is enhanced images.
+title: EnhancedImageUnit - Dynamsoft Document Normalizer Android SDK API Reference
+description: The class EnhancedImageUnit represents an intermediate result unit whose type is enhanced images.
 keywords: enhanced images, java, kotlin
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
 noTitleIndex: true
 ---
 
-# EnhancedImagesUnit
+# EnhancedImageUnit
 
-The `EnhancedImagesUnit` class represents an intermediate result unit whose type is enhanced images.
+The `EnhancedImageUnit` class represents an intermediate result unit whose type is enhanced images.
 
 ## Definition
 
@@ -19,7 +19,7 @@ The `EnhancedImagesUnit` class represents an intermediate result unit whose type
 *Assembly:* DynamsoftCaptureVisionBundle.aar
 
 ```java
-class EnhancedImagesUnit extends IntermediateResultUnit
+class EnhancedImageUnit extends IntermediateResultUnit
 ```
 
 ## Methods
@@ -50,7 +50,7 @@ A [`EnhancedImageElement`](enhanced-image-element.md) object that represents the
 Sets a [`EnhancedImageElement`](enhanced-image-element.md) as the enhanced image.
 
 ```java
-void setEnhancedImage(EnhancedImageElement element);
+int setEnhancedImage(EnhancedImageElement element);
 ```
 
 **Parameters**

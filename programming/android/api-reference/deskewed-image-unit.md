@@ -50,7 +50,7 @@ A [`DeskewedImageElement`](deskewed-image-element.md) object that represents the
 Sets a [`DeskewedImageElement`](deskewed-image-element.md) as the deskewed image.
 
 ```java
-void setDeskewedImage(DeskewedImageElement element, Matrix matrixToOriginalImage);
+int setDeskewedImage(DeskewedImageElement element, Matrix matrixToOriginalImage);
 ```
 
 **Parameters**
