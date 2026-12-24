@@ -23,7 +23,7 @@ Since the SDK architecture has changed, you have to change your `Podfile` to inc
 pod 'DynamsoftDocumentNormalizerBundle','{version-number}'
 ```
 
->Note: Please view [user guide](user-guide.md#add-the-frameworks-via-cocoapodsn) for the most up-to-date version number.
+>Note: Please view [user guide](user-guide.md#add-the-xcframeworks-via-cocoapods) for the most up-to-date version number.
 
 ### Migrate from Class DynamsoftDocumentNormalizer to Class DSCaptureVisionRouter
 

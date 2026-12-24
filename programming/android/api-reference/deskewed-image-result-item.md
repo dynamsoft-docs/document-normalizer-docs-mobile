@@ -27,7 +27,7 @@ class DeskewedImageResultItem extends CapturedResultItem
 | Methods | Description |
 | ---------- | ----------- |
 | [`getImageData`](#getimagedata) | Returns an `ImageData` object as the deskewed image. |
-| [`getSourceDeskewQuad`](#getlocation) | Returns the quadrilateral from which you get the deskewed image result item. |
+| [`getSourceDeskewQuad`](#getsourcedeskewquad) | Returns the quadrilateral from which you get the deskewed image result item. |
 | [`getCrossVerificationStatus`](#getcrossverificationstatus) | Returns the cross verification status of the result item. |
 | [`getOriginalToLocalMatrix`](#getoriginaltolocalmatrix) | Returns the transformation matrix from the original image coordinate system to the local coordinate system. |
 

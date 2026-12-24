@@ -25,7 +25,7 @@ interface DeskewedImageResultItem extends CapturedResultItem
 | Property | Type | Description |
 | -------- | ---- | ----------- |
 | [`imageData`](#imagedata) | *ImageData* | An `ImageData` object as the deskewed image. |
-| [`sourceDeskewQuad`](#location) | *Quadrilateral* | The quadrilateral from which you get the deskewed image result item. |
+| [`sourceDeskewQuad`](#sourcedeskewquad) | *Quadrilateral* | The quadrilateral from which you get the deskewed image result item. |
 | [`crossVerificationStatus`](#crossverificationstatus) | *EnumCrossVerificationStatus* | The cross verification status of the result item. |
 | [`originalToLocalMatrix`](#originaltolocalmatrix) | *Array\<number\>* | The transformation matrix from the original image coordinate system to the local coordinate system. |
 

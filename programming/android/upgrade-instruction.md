@@ -25,7 +25,7 @@ dependencies {
 }
 ```
 
->Note: Please view [user guide](user-guide.md#add-the-library-via-maven) for the most up-to-date version number.
+>Note: Please view [user guide](user-guide.md#add-the-sdk) for the most up-to-date version number.
 
 ### Migrate from Class DocumentNormalizer to Class CaptureVisionRouter
 

@@ -33,7 +33,7 @@ class DeskewedImageElement : RegionObjectElement
 
 | Methods | Description |
 | ------- | ----------- |
-| [`setImageData`](#getimagedata) | Sets the image data of the deskewed image with a `DSImageData` object. |
+| [`setImageData`](#setimagedata) | Sets the image data of the deskewed image with a `DSImageData` object. |
 
 
 | Attributes | Type | Description |
