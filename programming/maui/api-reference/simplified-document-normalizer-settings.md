@@ -16,7 +16,7 @@ The `SimplifiedDocumentNormalizerSettings` class represents a series of simple s
 
 *Namespace:* Dynamsoft.DocumentNormalizer.Maui
 
-*Assembly:* Dynamsoft.DocumentNormalizer.Maui
+*Assembly:* Dynamsoft.CaptureVisionBundle.Maui
 
 ```csharp
 class SimplifiedDocumentNormalizerSettings
@@ -39,7 +39,7 @@ class SimplifiedDocumentNormalizerSettings
 
 ### GrayscaleTransformationModes
 
-Defines the grayscale transformation modes with an array of [`EnumGrayscaleTransformationMode`]({{ site.dcv_enumerations }}core/grayscale-transformation-mode.html?lang=maui) items. This parameter is important when working with inverted documents, and must be used in order to locate the inverted document boundary.
+Defines the grayscale transformation modes with an array of [`EnumGrayscaleTransformationMode`]({{ site.dcv_maui_api }}core/enum/grayscale-transformation-mode.html) items. This parameter is important when working with inverted documents, and must be used in order to locate the inverted document boundary.
 
 ```csharp
 EnumGrayscaleTransformationMode[] GrayscaleTransformationModes { get; set ; }
@@ -55,7 +55,7 @@ EnumGrayscaleEnhancementMode[] GrayscaleEnhancementModes { get; set; }
 
 ### ColourMode
 
-Defines the colour mode of the normalized image with an [`EnumImageColourMode`]({{ site.dcv_enumerations }}document-normalizer/image-colour-mode.html?lang=maui) member. By default, the normalized image will output in colour. In order to make the result image grayscale or binary, setting the `ColourMode` to the corresponding pixel type will do the trick.
+Defines the colour mode of the normalized image with an [`EnumImageColourMode`](enum/colour-mode.md) member. By default, the normalized image will output in colour. In order to make the result image grayscale or binary, setting the `ColourMode` to the corresponding pixel type will do the trick.
 
 ```csharp
 EnumImageColourMode ColourMode { get; set; }
