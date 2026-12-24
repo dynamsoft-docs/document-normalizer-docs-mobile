@@ -68,7 +68,7 @@ The confidence as document boundary of current object.
 Returns the cross verification status of the result. The cross verification status determines whether the result item is approved by the multi-frame cross verification mechanism. If approved, the cross verification status is `CVS_PASSED`. Otherwise, it is `CVS_FAILED`.
 
 ```java
-EnumCrossVerificationStatus getCrossVerificationStatus();
+@EnumCrossVerificationStatus int getCrossVerificationStatus();
 ```
 
 **Return Value**

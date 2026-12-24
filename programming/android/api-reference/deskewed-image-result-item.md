@@ -54,22 +54,22 @@ The `ImageData` object as the deskewed image.
 
 ### getSourceDeskewQuad
 
-Returns the soure [Quadrilateral]({{ site.dcv_android_api }}core/basic-structures/quadrilateral.html) that used to deskew the image.
+Returns the source [Quadrilateral]({{ site.dcv_android_api }}core/basic-structures/quadrilateral.html) that is used to deskew the image.
 
 ```java
-Quadrilateral getLocation();
+Quadrilateral getSourceDeskewQuad();
 ```
 
 **Return Value**
 
-The soure [Quadrilateral]({{ site.dcv_android_api }}core/basic-structures/quadrilateral.html) that used to deskew the image.
+The source [Quadrilateral]({{ site.dcv_android_api }}core/basic-structures/quadrilateral.html) that is used to deskew the image.
 
 ### getCrossVerificationStatus
 
 Returns the cross verification status of the result item. The cross verification status determines whether the result item is approved by the multi-frame cross verification mechanism. If approved, the cross verification status is `CVS_PASSED`. Otherwise, it is `CVS_FAILED`.
 
 ```java
-EnumCrossVerificationStatus getCrossVerificationStatus();
+@EnumCrossVerificationStatus int getCrossVerificationStatus();
 ```
 
 **Return Value**

@@ -19,7 +19,7 @@ The class `ProcessedDocumentResult` represents a collection of captured result i
 *Assembly:* DynamsoftCaptureVisionBundle.aar
 
 ```java
-class ProcessedDocumentResult
+class ProcessedDocumentResult extends CapturedResultBase
 ```
 
 ## Methods
