@@ -111,7 +111,7 @@ In this section, let's see how to create a HelloWorld app for detecting and norm
 
 1. Open Android Studio, select **File > New > New Project**.
 
-2. Choose the correct template for your project. In this sample, we use **Empty Activity**.
+2. Choose the correct template for your project. In this sample, we use **Empty Views Activity**.
 
 3. When prompted, choose your app name 'HelloWorld' and set the **Save** location, **Language**, and **Minimum SDK** (we use 21 here).
     > Note:
