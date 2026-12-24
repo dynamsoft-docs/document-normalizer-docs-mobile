@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: EnhancedImageResultItem - Dynamsoft Capture Vision React Native SDK API Reference
-description: Interface EnhancedImageResultItem of Dynamsoft Capture Vision React Native represents a captured result item whose type is a enhanced image. It stores the enhanced image information.
+description: Interface EnhancedImageResultItem of Dynamsoft Capture Vision React Native represents a captured result item whose type is an enhanced image. It stores the enhanced image information.
 keywords: enhanced image result item, js
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # EnhancedImageResultItem
 
-Interface `EnhancedImageResultItem` is an extension of [`CapturedResultItem`]({{ site.dcv_react_native_api }}core/captured-result-item.html) that represents a enhanced image. This is the most basic unit of the enhanced image result, one of the captured result types that the Capture Vision Router can output. 
+Interface `EnhancedImageResultItem` is an extension of [`CapturedResultItem`]({{ site.dcv_react_native_api }}core/captured-result-item.html) that represents an enhanced image. This is the most basic unit of the enhanced image result, one of the captured result types that the Capture Vision Router can output. 
 
 ## Definition
 

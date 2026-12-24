@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: DSEnhancedImageResultItem - Dynamsoft Document Normalizer module iOS Edition API Reference
-description: The class DSEnhancedImageResultItem of Dynamsoft Document Normalizer module represents a captured result item whose type is a enhanced image. It stores the enhanced image information.
+description: The class DSEnhancedImageResultItem of Dynamsoft Document Normalizer module represents a captured result item whose type is an enhanced image. It stores the enhanced image information.
 keywords: enhanced image result item, objective-c, swift
 needGenerateH3Content: true
 needAutoGenerateSidebar: true
@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # DSEnhancedImageResultItem
 
-The `DSEnhancedImageResultItem` class  is an extension of [`DSCapturedResultItem`]({{ site.dcv_ios_api }}core/basic-structures/captured-result-item.html) that represents a enhanced image. This is the most basic unit of the enhanced image result, one of the captured result types that the Capture Vision Router can output.
+The `DSEnhancedImageResultItem` class  is an extension of [`DSCapturedResultItem`]({{ site.dcv_ios_api }}core/basic-structures/captured-result-item.html) that represents an enhanced image. This is the most basic unit of the enhanced image result, one of the captured result types that the Capture Vision Router can output.
 
 ## Definition
 
@@ -33,7 +33,7 @@ class EnhancedImageResultItem : CapturedResultItem
 
 | Attributes | Type | Description |
 | ---------- | ---- | ----------- |
-| [`imageData`](#imagedata) | *DSImageData \** | A `DSImageData` object as the image data of a enhanced image. |
+| [`imageData`](#imagedata) | *DSImageData \** | A `DSImageData` object as the image data of an enhanced image. |
 | [`originalToLocalMatrix`](#originaltolocalmatrix) | *CGAffineTransform* | The transformation matrix from the original image coordinate system to the local coordinate system. |
 
 The following attributes are inherited from [`DSCapturedResultItem`]({{ site.dcv_ios_api }}core/basic-structures/captured-result-item.html).

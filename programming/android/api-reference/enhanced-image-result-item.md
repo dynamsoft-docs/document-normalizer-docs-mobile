@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # EnhancedImageResultItem
 
-The `EnhancedImageResultItem` class is an extension of [`CapturedResultItem`]({{ site.dcv_android_api }}core/basic-structures/captured-result-item.html) that represents a enhanced image. This is the most basic unit of the enhanced image result, one of the captured result types that the Capture Vision Router can output. 
+The `EnhancedImageResultItem` class is an extension of [`CapturedResultItem`]({{ site.dcv_android_api }}core/basic-structures/captured-result-item.html) that represents an enhanced image. This is the most basic unit of the enhanced image result, one of the captured result types that the Capture Vision Router can output. 
 
 ## Definition
 

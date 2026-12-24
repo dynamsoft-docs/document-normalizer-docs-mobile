@@ -26,7 +26,7 @@ class EnhancedImageElement extends RegionObjectElement
 
 | Methods | Description |
 | ---------- | ----------- |
-| [`setImageData`](#getimagedata) | Sets the image data of the deskewed image with a `DSImageData` object. |
+| [`setImageData`](#setimagedata) | Sets the image data of the enhanced image with a `DSImageData` object. |
 
 The following methods are inherited from class [`RegionObjectElement`]({{ site.dcv_android_api }}core/intermediate-results/region-object-element.html).
 

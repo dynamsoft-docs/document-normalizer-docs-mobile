@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: Detect and Normalize Document - MAUI User Guide
-description: This page introduce how to detect and normalize document with Dynamsoft Capture Vision MAUI SDK.
+description: This page introduces how to detect and normalize document with Dynamsoft Capture Vision MAUI SDK.
 keywords: user guide, maui
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
@@ -37,7 +37,7 @@ noTitleIndex: true
 
 ## System Requirements
 
-### .Net
+### .NET
 
 - .NET 10.0.
 
@@ -84,8 +84,8 @@ You need to add the library via the project file and complete additional steps f
 
 > Note:
 >
-> - Windows system have a limitation of 260 characters in the path. If you don't use console to install the package, you will receive error "Could not find a part of the path 'C:\Users\admin\.nuget\packages\dynamsoft.imageprocessing.ios\2.2.300\lib\net7.0-ios16.1\Dynamsoft.ImageProcessing.iOS.resources\DynamsoftImageProcessing.xcframework\ios-arm64\dSYMs\DynamsoftImageProcessing.framework.dSYM\Contents\Resources\DWARF\DynamsoftImageProcessing'"
-> - The library only support Android & iOS platform. Be sure that you remove the other platforms like Windows, maccatalyst, etc.
+> - Windows systems have a limitation of 260 characters in the path. If you don't use the console to install the package, you will receive the error "Could not find a part of the path 'C:\Users\admin\.nuget\packages\dynamsoft.imageprocessing.ios\2.2.300\lib\net7.0-ios16.1\Dynamsoft.ImageProcessing.iOS.resources\DynamsoftImageProcessing.xcframework\ios-arm64\dSYMs\DynamsoftImageProcessing.framework.dSYM\Contents\Resources\DWARF\DynamsoftImageProcessing'"
+> - The library only supports the Android & iOS platforms. Be sure that you remove the other platforms like Windows, maccatalyst, etc.
 
 ## Build Your Document Scanner App
 
@@ -98,22 +98,22 @@ Now you will learn how to create a simple document scanner app using Dynamsoft C
 
 ### Set up Development Environment
 
-If you are a beginner with MAUI, please follow the guide on the <a href="https://learn.microsoft.com/en-us/dotnet/maui/get-started/installation" target="_blank">.Net MAUI official website</a> to set up the development environment.
+If you are a beginner with MAUI, please follow the guide on the <a href="https://learn.microsoft.com/en-us/dotnet/maui/get-started/installation" target="_blank">.NET MAUI official website</a> to set up the development environment.
 
 ### Initialize the Project
 
 #### Visual Studio
 
-1. Open the Visual Studio and select **Create a new project**.
-2. Select **.Net MAUI App** and click **Next**.
+1. Open Visual Studio and select **Create a new project**.
+2. Select **.NET MAUI App** and click **Next**.
 3. Name the project **ScanDocument**. Select a location for the project and click **Next**.
-4. Select **.Net 10.0** and click **Create**.
+4. Select **.NET 10.0** and click **Create**.
 
 #### Visual Studio for Mac
 
 1. Open Visual Studio and select **New**.
-2. Select **Multiplatform > App > .Net MAUI App > C#** and click **Continue**.
-3. Select **.Net 10.0** and click **Continue**.
+2. Select **Multiplatform > App > .NET MAUI App > C#** and click **Continue**.
+3. Select **.NET 10.0** and click **Continue**.
 4. Name the project **ScanDocument** and select a location, click **Create**.
 
 ### Include the Library
@@ -281,7 +281,7 @@ public static class MauiProgram
    }
    ```
 
-### Add a EditorPage for Detected Boundary Editing
+### Add an EditorPage for Detected Boundary Editing
 
 1. Create a new ContentPage(XAML) and name it EditorPage.
 
@@ -366,7 +366,7 @@ public static class MauiProgram
    }
    ```
 
-### Add a ImagePage for Displaying the Processed Document
+### Add an ImagePage for Displaying the Processed Document
 
 1. Create a new ContentPage(XAML) and name it ImagePage.
 
@@ -481,7 +481,7 @@ You can get the similar source code of the ScanDocument app from the following l
 
 - [ScanDocument MAUI Sample](https://github.com/Dynamsoft/capture-vision-maui-samples/tree/main/ScanDocument){:target="_blank"}.
 
-> Note: If you are running Android only on Visual Studio Windows, please manually exclude iOS and Windows platforms. Otherwise, the Visual Studio will report type or namespace not found errors.
+> Note: If you are running Android only on Visual Studio Windows, please manually exclude iOS and Windows platforms. Otherwise, Visual Studio will report type or namespace not found errors.
 
 ![Exclude iOS and Windows from targets](../assets/maui-exclude.png)
 

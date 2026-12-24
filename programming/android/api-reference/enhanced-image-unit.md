@@ -35,7 +35,7 @@ The following methods are inherited from class [`IntermediateResultUnit`]({{ sit
 
 ### getEnhancedImage
 
-Gets a enhanced image.
+Gets an enhanced image.
 
 ```java
 EnhancedImageElement getEnhancedImage();

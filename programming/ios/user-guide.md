@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: Detect and Normalize Document - iOS User Guide
-description: This page introduce how to detect and normalize document with Dynamsoft Capture Vision iOS SDK.
+description: This page introduces how to detect and normalize document with Dynamsoft Capture Vision iOS SDK.
 keywords: user guide, iOS, document scanner
 needAutoGenerateSidebar: true
 needGenerateH4Content: true
@@ -54,7 +54,7 @@ There are two ways to add the SDK into your project - **CocoaPods**, or via **Sw
    end
    ```
 
-2. Execute the pod command to install the frameworks and generate workspace(**HelloWorld.xcworkspace**):
+2. Execute the pod command to install the frameworks and generate the workspace (**HelloWorld.xcworkspace**):
 
    ```sh
    pod install
@@ -62,9 +62,9 @@ There are two ways to add the SDK into your project - **CocoaPods**, or via **Sw
 
 ### Add the xcframeworks via Swift Package Manager
 
-1. In your Xcode project, go to **File --> AddPackages**.
+1. In your Xcode project, go to **File --> Add Packages**.
 
-2. In the top-right section of the window, search "https://github.com/Dynamsoft/capture-vision-spm"
+2. In the top-right section of the window, search "https://github.com/Dynamsoft/capture-vision-spm".
 
 3. Select `capture-vision-spm`, choose `Exact version`, enter **3.6.6000**, then click **Add Package**.
 
@@ -482,7 +482,7 @@ override func viewWillDisappear(_ animated: Bool) {
    NS_ASSUME_NONNULL_END
    ```
 
-3. Configure the `ImageViewController` to display the normalized image..
+3. Configure the `ImageViewController` to display the normalized image.
 
    <div class="sample-code-prefix"></div>
    >- Objective-C
@@ -549,7 +549,7 @@ If your iOS version is 12.x or lower, please add the following additional steps:
 
 1. Remove the methods `application:didDiscardSceneSessions:` and `application:configurationForConnectingSceneSession:options:` from your `AppDelegate` file.
 2. Remove the `SceneDelegate.Swift` file (`SceneDelegate.h` & `SceneDelegate.m` for Objective-C).
-3. Remove the `Application Scene Manifest` from your info.plist file.
+3. Remove the `Application Scene Manifest` from your Info.plist file.
 4. Declaire the window in your `AppDelegate.Swift` file (`AppDelegate.h` for Objective-C).
 
    <div class="sample-code-prefix"></div>

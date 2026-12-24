@@ -40,7 +40,7 @@ The `CaptureVisionRouter` class serves as the central class of DCV's execution f
 
 The parameter system has been restructured and the template you used for v1.x cannot be directly recognized by v2.x (and beyond). Please <a href="https://www.dynamsoft.com/company/customer-service/#contact" target="_blank">contact us</a> to upgrade your parameter template.
 
-### Update Your Codes
+### Update Your Code
 
 #### Single Image Processing
 

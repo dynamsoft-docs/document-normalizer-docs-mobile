@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: Detect and Normalize Document - Android User Guide
-description: This page introduce how to detect and normalize document with Dynamsoft Capture Vision Android SDK.
+description: This page introduces how to detect and normalize document with Dynamsoft Capture Vision Android SDK.
 keywords: user guide, android, document scanner
 needAutoGenerateSidebar: true
 needGenerateH4Content: true
@@ -11,7 +11,7 @@ permalink: /programming/android/user-guide.html
 
 # Android User Guide for Document Scanner Integration
 
-In this guide, you will learn step by step on how to build a document scanner application with Dynamsoft Capture Vision Android SDK.
+In this guide, you will learn step by step how to build a document scanner application with Dynamsoft Capture Vision Android SDK.
 
 - [Android User Guide for Document Scanner Integration](#android-user-guide-for-document-scanner-integration)
   - [Requirements](#requirements)
@@ -176,7 +176,7 @@ Add the SDK to your new project. Please read [Add the SDK](#add-the-sdk) section
     </com.dynamsoft.dce.CameraView>
     ```
 
-2. Import the camera module, initialize the camera view and bind to the created Camera Enhancer instance in the file `MainActivity.java`.
+2. Import the camera module, initialize the camera view and bind it to the created Camera Enhancer instance in the file `MainActivity.java`.
 
    ```java
    ...
@@ -306,7 +306,7 @@ Add the SDK to your new project. Please read [Add the SDK](#add-the-sdk) section
 
 #### Start and Stop Video Document Normalization
 
-1. Override the `MainActivity.onResume` function to open camera and start video document normalization, override the `MainActivity.onPause` function to close camera and stop video document normalization.
+1. Override the `MainActivity.onResume` function to open the camera and start video document normalization, override the `MainActivity.onPause` function to close the camera and stop video document normalization.
 
    ```java
    ...
@@ -411,7 +411,7 @@ Add the SDK to your new project. Please read [Add the SDK](#add-the-sdk) section
 
    ```
 
-3. In the Project window, open **app > res > layout > `activity_result.xml`**, create a image view under the root node to display the result image.
+3. In the Project window, open **app > res > layout > `activity_result.xml`**, create an image view under the root node to display the result image.
 
    ```xml
    <ImageView
