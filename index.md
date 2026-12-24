@@ -11,4 +11,6 @@ description: Documentation Homepage
 
 - [Android]({{ site.android }})
 - [iOS]({{ site.ios }})
-- [Xamarin.Forms]({{ site.xamarin }})
+- [.NET MAUI]({{ site.baseurl }}/programming/maui/)
+- [Flutter]({{ site.baseurl }}/programming/flutter/)
+- [React Native]({{ site.baseurl }}/programming/react-native/)
