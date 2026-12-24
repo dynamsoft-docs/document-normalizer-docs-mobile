@@ -54,7 +54,7 @@ int confidenceAsDocumentBoundary;
 
 ### crossVerificationStatus
 
-Returns the cross verification status of the result. The cross verification status determines whether the result item is approved by the multi-frame cross verification mechanism. If approved, the cross verification status is `CVS_PASSED`. Otherwise, it is `CVS_FAILED`.
+Returns the cross verification status of the result. The cross verification status determines whether the result item is approved by the multi-frame cross verification mechanism. The value is `EnumCrossVerificationStatus.passed`, `failed`, or `notVerified`.
 
 ```dart
 EnumCrossVerificationStatus crossVerificationStatus;

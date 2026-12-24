@@ -24,10 +24,10 @@ class EnhancedImageResultItem extends CapturedResultItem
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
-| [`imageData`](#imagedata) | *ImageData* | An `ImageData` object as the enhanced image. |
+| [`imageData`](#imagedata) | *ImageData?* | An `ImageData` object as the enhanced image. |
 | [`originalToLocalMatrix`](#originaltolocalmatrix) | *Matrix4* | The transformation matrix from the original image coordinate system to the local coordinate system. |
 
-The following methods are inherited from [`CapturedResultItem`]({{ site.dcv_flutter_api }}core/captured-result-item.html).
+The following properties are inherited from [`CapturedResultItem`]({{ site.dcv_flutter_api }}core/captured-result-item.html).
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |

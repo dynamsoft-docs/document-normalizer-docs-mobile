@@ -24,12 +24,12 @@ class DeskewedImageResultItem extends CapturedResultItem
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
-| [`imageData`](#imagedata) | *ImageData* | An `ImageData` object as the deskewed image. |
+| [`imageData`](#imagedata) | *ImageData?* | An `ImageData` object as the deskewed image. |
 | [`sourceDeskewQuad`](#sourcedeskewquad) | *Quadrilateral* | The quadrilateral from which you get the deskewed image result item. |
 | [`crossVerificationStatus`](#crossverificationstatus) | *EnumCrossVerificationStatus* | The cross verification status of the result item. |
 | [`originalToLocalMatrix`](#originaltolocalmatrix) | *Matrix4* | The transformation matrix from the original image coordinate system to the local coordinate system. |
 
-The following methods are inherited from [`CapturedResultItem`]({{ site.dcv_flutter_api }}core/captured-result-item.html).
+The following properties are inherited from [`CapturedResultItem`]({{ site.dcv_flutter_api }}core/captured-result-item.html).
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
@@ -47,7 +47,7 @@ ImageData? imageData;
 
 ### sourceDeskewQuad
 
-The soure [Quadrilateral]({{ site.dcv_flutter_api }}core/quadrilateral.html) that used to deskew the image.
+The source [Quadrilateral]({{ site.dcv_flutter_api }}core/quadrilateral.html) that is used to deskew the image.
 
 ```dart
 Quadrilateral sourceDeskewQuad;
@@ -55,7 +55,7 @@ Quadrilateral sourceDeskewQuad;
 
 ### crossVerificationStatus
 
-The cross verification status of the result item. The cross verification status determines whether the result item is approved by the multi-frame cross verification mechanism. If approved, the cross verification status is `CVS_PASSED`. Otherwise, it is `CVS_FAILED`.
+The cross verification status of the result item. The cross verification status determines whether the result item is approved by the multi-frame cross verification mechanism. The value is `EnumCrossVerificationStatus.passed`, `failed`, or `notVerified`.
 
 ```dart
 EnumCrossVerificationStatus crossVerificationStatus;
