@@ -10,7 +10,7 @@ noTitleIndex: true
 
 # SimplifiedDocumentNormalizerSettings
 
-The `SimplifiedDocumentNormalizerSettings` class represents a series of simple settings related to the Document Normalizer. Please note that this is not the full list of settings that can be utilized by the Document Normalizer, which you can find on the [Dynamsoft Document Normalizer Parameters]({{ site.parameters }}reference/index.html){:target="_blank"} page.
+The `SimplifiedDocumentNormalizerSettings` class represents a series of simple settings related to the Document Normalizer. Please note that this is not the full list of settings that can be utilized by the Document Normalizer, which you can find on the [Dynamsoft Document Normalizer Parameters]({{ site.dcv_parameters_reference }}document-normalizer-task-settings/index.html){:target="_blank"} page.
 
 ## Definition
 
