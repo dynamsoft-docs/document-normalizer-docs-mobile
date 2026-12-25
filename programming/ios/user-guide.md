@@ -533,7 +533,7 @@ override func viewWillDisappear(_ animated: Bool) {
    }
    ```
 
-4. Go to your **Main.storyboard** and add **Navigation Controller**.
+4. In **Main.storyboard**, select the view controller, and choose **Editor > Embed In > Navigation Controller**. Make sure that the navigation controller is the initial view controller and that `ViewController` is its root view controller.
 
 &nbsp;
 
