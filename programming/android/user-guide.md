@@ -113,7 +113,7 @@ In this section, let's see how to create a HelloWorld app for detecting and norm
 
 2. Choose the correct template for your project. In this sample, we use **Empty Views Activity**.
 
-3. When prompted, choose your app name 'HelloWorld' and set the **Save** location, **Language**, and **Minimum SDK** (we use 21 here).
+3. When prompted, choose your app name 'HelloWorld' and set the **Save** location, **Language** (we use Java here), and **Minimum SDK** (we use 21 here).
     > Note:
     >
     > - With **minSdkVersion** set to 21, your app is compatible with more than 94.1% of devices on the Google Play Store (last update: March 2021).
@@ -386,9 +386,9 @@ Add the SDK to your new project. Please read [Add the SDK](#add-the-sdk) section
 
 #### Display the Normalized Image
 
-1. Create a new empty activity named `ResultActivity`.
+1. Create a new **Empty Views Activity** named `ResultActivity`.
 
-2. In the AndroidManifest.xml file, declare the `ResultActivity`.
+2. In the AndroidManifest.xml file, check the declaration of `ResultActivity`. Android Studio adds one when it creates the activity. Edit that element, and do not add a second one.
 
    ```xml
 
@@ -420,7 +420,7 @@ Add the SDK to your new project. Please read [Add the SDK](#add-the-sdk) section
       android:layout_height="match_parent"/>
    ```
 
-4. Display the normalized image.
+4. In the file `ResultActivity.java`, display the normalized image.
 
    ```java
    import android.os.Bundle;
