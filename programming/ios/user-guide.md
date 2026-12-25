@@ -80,7 +80,7 @@ This guide will walk you through the process of creating a HelloWorld app for de
 >Note:
 >
 > - Xcode 14.0 is used in this guide.
-> - You can get the source code of the HelloWorld app from the following link
+> - You can get the similar source code of the HelloWorld app from the following link
 >   - [ScanDocument iOS Sample](https://github.com/Dynamsoft/capture-vision-mobile-samples/tree/main/ios/DocumentScanner/ScanDocuments){:target="_blank"}.
 
 ### Create a New Project
@@ -550,5 +550,5 @@ Add **Privacy - Camera Usage Description** to the `Info.plist` of your project t
 
 > Note:
 >
-> - You can get the source code of the HelloWorld app from the following link
+> - You can get the similar source code of the HelloWorld app from the following link
 >   - [ScanDocument iOS Sample](https://github.com/Dynamsoft/capture-vision-mobile-samples/tree/main/ios/DocumentScanner/ScanDocuments){:target="_blank"}.
