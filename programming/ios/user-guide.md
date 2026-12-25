@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: Detect and Normalize Document - iOS User Guide
-description: This page introduces how to detect and normalize document with Dynamsoft Capture Vision iOS SDK.
+description: This page introduces how to detect and normalize documents with Dynamsoft Capture Vision iOS SDK.
 keywords: user guide, iOS, document scanner
 needAutoGenerateSidebar: true
 needGenerateH4Content: true

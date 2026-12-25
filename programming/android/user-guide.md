@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: Detect and Normalize Document - Android User Guide
-description: This page introduces how to detect and normalize document with Dynamsoft Capture Vision Android SDK.
+description: This page introduces how to detect and normalize documents with Dynamsoft Capture Vision Android SDK.
 keywords: user guide, android, document scanner
 needAutoGenerateSidebar: true
 needGenerateH4Content: true

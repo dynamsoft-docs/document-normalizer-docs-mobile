@@ -1,7 +1,7 @@
 ---
 layout: default-layout
 title: Detect and Normalize Document - MAUI User Guide
-description: This page introduces how to detect and normalize document with Dynamsoft Capture Vision MAUI SDK.
+description: This page introduces how to detect and normalize documents with Dynamsoft Capture Vision MAUI SDK.
 keywords: user guide, maui
 needAutoGenerateSidebar: true
 needGenerateH3Content: true
