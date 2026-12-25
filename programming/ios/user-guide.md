@@ -59,6 +59,8 @@ There are two ways to add the SDK into your project - **CocoaPods**, or via **Sw
    pod install
    ```
 
+   > Note: If the build fails with a "Sandbox: rsync" error, see [User Script Sandboxing]({{ site.dcv_ios }}faq/sandboxing.html).
+
 ### Add the xcframeworks via Swift Package Manager
 
 1. In your Xcode project, go to **File --> Add Packages**.
